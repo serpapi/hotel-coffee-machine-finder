@@ -3,6 +3,7 @@
 
 require "json"
 require "date"
+require "fileutils"
 require "dotenv/load"
 require "serpapi"
 require "ruby_llm"
@@ -18,12 +19,15 @@ CHECK_IN_DATE = ENV.fetch("HOTEL_CHECK_IN_DATE") { (Date.today + 1).iso8601 }
 CHECK_OUT_DATE = ENV.fetch("HOTEL_CHECK_OUT_DATE") { (Date.today + 2).iso8601 }
 HOTEL_ADULTS = ENV.fetch("HOTEL_ADULTS", "2")
 HOTEL_CLASS = ENV.fetch("HOTEL_CLASS", "4")
-HOTEL_RESULT_LIMIT = ENV.fetch("HOTEL_RESULT_LIMIT", "20").to_i
+HOTEL_RESULT_LIMIT = ENV.fetch("HOTEL_RESULT_LIMIT", "1").to_i
 HOTEL_SEARCH_PAGES = ENV.fetch("HOTEL_SEARCH_PAGES", "1").to_i
 HOTEL_PHOTO_LIMIT = ENV.fetch("HOTEL_PHOTO_LIMIT", "1").to_i
 FETCH_HOTEL_PHOTOS = ENV.fetch("FETCH_HOTEL_PHOTOS", "1") == "1"
 SERPAPI_DEBUG = ENV.fetch("SERPAPI_DEBUG", "1") != "0"
 SERPAPI_DEBUG_STDOUT = ENV.fetch("SERPAPI_DEBUG_STDOUT", "0") == "1"
+VISION_DEBUG = ENV.fetch("VISION_DEBUG", "1") != "0"
+VISION_DEBUG_STDOUT = ENV.fetch("VISION_DEBUG_STDOUT", "0") == "1"
+VISION_DEBUG_DIR = ENV.fetch("VISION_DEBUG_DIR", "vision_debug")
 
 if Date.iso8601(CHECK_OUT_DATE) <= Date.iso8601(CHECK_IN_DATE)
   abort "HOTEL_CHECK_OUT_DATE must be after HOTEL_CHECK_IN_DATE"
@@ -34,11 +38,24 @@ RubyLLM.configure do |config|
 end
 
 PROMPT = <<~PROMPT
-  Analyze this hotel room image.
+  Analyze the attached image from a hotel listing.
 
-  Determine whether there is a REAL coffee machine visible.
+  Determine whether there is a REAL coffee machine visibly present in the image.
 
-  Accept:
+  Important:
+  - Do not infer from the hotel name, amenities, listing context, or likelihood.
+  - If the image is an exterior/building facade, street view, reception area, front desk,
+    lobby, restaurant, breakfast room, bar, bathroom, hallway, generic city photo, map,
+    logo, or any image where no coffee machine is clearly visible, return coffee_machine: false.
+  - Do not classify reception/front-desk/common-area photos as guest_room.
+  - suitable_room_photo must be true only for a private guest room, suite, or in-room kitchenette.
+    A suitable room photo should show private-room evidence such as a bed, bedside table,
+    wardrobe, desk in a guest room, private kitchenette, or suite living area. If this evidence
+    is missing, suitable_room_photo must be false.
+  - Only return coffee_machine: true when a coffee machine itself is clearly visible inside a
+    suitable private guest-room/suite/kitchenette context.
+
+  Accept as coffee machines:
   - Nespresso machines
   - Espresso machines
   - Pod coffee makers
@@ -52,15 +69,55 @@ PROMPT = <<~PROMPT
   - Tea trays
   - Mini bars
   - Beverage menus
+  - Cups only
+  - Coffee served in a cup
+  - Exterior hotel photos
+  - Reception desks
+  - Front desks
+  - Lobby/common-area coffee service
 
   Return ONLY valid JSON:
 
   {
+    "scene_type": "guest_room | kitchenette | suite | reception | lobby | restaurant | exterior | bathroom | hallway | other",
+    "suitable_room_photo": true,
+    "room_evidence": "Bed and bedside table are visible",
     "coffee_machine": true,
+    "coffee_machine_evidence": "Black Nespresso machine visible on cabinet",
     "confidence": 0.95,
-    "reason": "Black Nespresso machine visible on cabinet"
+    "reason": "Black Nespresso machine visible on cabinet in a private guest room"
   }
 PROMPT
+
+COFFEE_MACHINE_SCHEMA = {
+  name: "coffee_machine_detection",
+  strict: true,
+  schema: {
+    type: "object",
+    properties: {
+      scene_type: {
+        type: "string",
+        enum: %w[guest_room kitchenette suite reception lobby restaurant exterior bathroom hallway other]
+      },
+      suitable_room_photo: { type: "boolean" },
+      room_evidence: { type: "string" },
+      coffee_machine: { type: "boolean" },
+      coffee_machine_evidence: { type: "string" },
+      confidence: { type: "number" },
+      reason: { type: "string" }
+    },
+    required: %w[
+      scene_type
+      suitable_room_photo
+      room_evidence
+      coffee_machine
+      coffee_machine_evidence
+      confidence
+      reason
+    ],
+    additionalProperties: false
+  }
+}.freeze
 
 ROOM_SECTION_NAMES = [
   "rooms",
@@ -78,26 +135,91 @@ ROOM_SECTION_NAMES = [
 
 class CoffeeMachineDetector
   def self.detect(image_url)
+    puts "Vision request image: #{image_url}"
+
     response =
       RubyLLM
         .chat(model: "gpt-4.1-mini")
         .with_instructions(PROMPT)
+        .with_schema(COFFEE_MACHINE_SCHEMA)
         .ask(
-          [
-            {
-              type: "image_url",
-              image_url: image_url
-            }
-          ]
+          "Analyze the attached image and return the structured JSON detection result.",
+          with: image_url
         )
 
-    JSON.parse(response.content)
+    raw_response = response.content
+    parsed_response = parse_response(raw_response)
+
+    debug(image_url, raw_response, parsed_response)
+
+    puts "Vision result: scene=#{parsed_response["scene_type"] || "unknown"}, " \
+      "suitable_room_photo=#{parsed_response["suitable_room_photo"]}, " \
+      "room_evidence=#{parsed_response["room_evidence"]}, " \
+      "coffee_machine=#{parsed_response["coffee_machine"]}, " \
+      "coffee_machine_evidence=#{parsed_response["coffee_machine_evidence"]}, " \
+      "confidence=#{parsed_response["confidence"]}, " \
+      "reason=#{parsed_response["reason"]}"
+
+    parsed_response
   rescue JSON::ParserError => e
     puts "JSON parse failed: #{e.message}"
+    debug(image_url, raw_response, nil, error: e)
     nil
   rescue => e
     puts "Vision request failed: #{e.class}: #{e.message}"
+    debug(image_url, defined?(raw_response) ? raw_response : nil, nil, error: e)
     nil
+  end
+
+  def self.parse_response(response_content)
+    parsed_response =
+      case response_content
+      when Hash
+        response_content
+      else
+        JSON.parse(response_content.to_s)
+      end
+
+    stringify_keys(parsed_response)
+  end
+
+  def self.stringify_keys(value)
+    case value
+    when Hash
+      value.each_with_object({}) do |(key, item), result|
+        result[key.to_s] = stringify_keys(item)
+      end
+    when Array
+      value.map { |item| stringify_keys(item) }
+    else
+      value
+    end
+  end
+
+  def self.debug(image_url, raw_response, parsed_response, error: nil)
+    return unless VISION_DEBUG
+
+    FileUtils.mkdir_p(VISION_DEBUG_DIR)
+
+    payload = {
+      image_url: image_url,
+      raw_response: raw_response,
+      parsed_response: parsed_response,
+      error_class: error&.class&.name,
+      error_message: error&.message
+    }
+
+    debug_path = File.join(VISION_DEBUG_DIR, "vision_response_#{next_debug_index}.json")
+    debug_json = JSON.pretty_generate(payload)
+
+    File.write(debug_path, debug_json)
+    puts "Vision debug saved to #{debug_path}"
+    puts debug_json if VISION_DEBUG_STDOUT
+  end
+
+  def self.next_debug_index
+    @debug_index ||= 0
+    @debug_index += 1
   end
 end
 
@@ -251,18 +373,23 @@ class PragueHotelCoffeeAnalyzer
 
     photos = fetch_hotel_photos(hotel)
 
-    puts "Photos found: #{photos.size}"
+    puts "Photos selected for analysis: #{photos.size}"
 
     detections =
       photos.filter_map do |photo_url|
         puts "Analyzing #{photo_url}"
 
-        CoffeeMachineDetector.detect(photo_url)
+        detection = CoffeeMachineDetector.detect(photo_url)
+        detection&.merge("image_url" => photo_url)
       end
 
     positives =
       detections.select do |d|
         d["coffee_machine"] == true &&
+          d["suitable_room_photo"] == true &&
+          suitable_scene_type?(d["scene_type"]) &&
+          d["room_evidence"].to_s.strip != "" &&
+          d["coffee_machine_evidence"].to_s.strip != "" &&
           d["confidence"].to_f >= 0.80
       end
 
@@ -272,6 +399,7 @@ class PragueHotelCoffeeAnalyzer
       highest_confidence: positives.map { |d| d["confidence"] }.max,
       positive_photos: positives.count,
       photos_scanned: photos.count,
+      detections: detections,
       evidence: positives.first(3)
     }
   rescue => e
@@ -279,6 +407,10 @@ class PragueHotelCoffeeAnalyzer
       hotel: value(hotel, :name),
       error: e.message
     }
+  end
+
+  def suitable_scene_type?(scene_type)
+    %w[guest_room kitchenette suite].include?(scene_type.to_s)
   end
 
   def fetch_hotel_photos(hotel)
