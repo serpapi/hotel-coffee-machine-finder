@@ -1,0 +1,110 @@
+[
+  {
+    "hotel": "Hotel Atlantic Prague Old Town",
+    "coffee_machine_present": true,
+    "highest_confidence": 0.9,
+    "positive_photos": 1,
+    "photos_scanned": 1,
+    "evidence": [
+      {
+        "coffee_machine": true,
+        "confidence": 0.9,
+        "reason": "Small black pod coffee machine is visible on the wooden cabinet near the electric kettle"
+      }
+    ]
+  },
+  {
+    "hotel": "Hapimag Resort Prague",
+    "coffee_machine_present": true,
+    "highest_confidence": 0.9,
+    "positive_photos": 1,
+    "photos_scanned": 1,
+    "evidence": [
+      {
+        "coffee_machine": true,
+        "confidence": 0.9,
+        "reason": "A coffee machine resembling a Nespresso or pod coffee maker is visible on the cabinet near the powered on TV."
+      }
+    ]
+  },
+  {
+    "hotel": "Hotel Planet Prague",
+    "coffee_machine_present": true,
+    "highest_confidence": 0.98,
+    "positive_photos": 1,
+    "photos_scanned": 1,
+    "evidence": [
+      {
+        "coffee_machine": true,
+        "confidence": 0.98,
+        "reason": "A black Nespresso machine is clearly visible on the cabinet next to the TV."
+      }
+    ]
+  },
+  {
+    "hotel": "Mariapoli Center - Accommodation in a quiet environment",
+    "coffee_machine_present": true,
+    "highest_confidence": 0.9,
+    "positive_photos": 1,
+    "photos_scanned": 1,
+    "evidence": [
+      {
+        "coffee_machine": true,
+        "confidence": 0.9,
+        "reason": "A silver drip coffee machine is visible on the counter near the window."
+      }
+    ]
+  },
+  {
+    "hotel": "Marianeum Hotel a školicí středisko",
+    "coffee_machine_present": true,
+    "highest_confidence": 0.9,
+    "positive_photos": 1,
+    "photos_scanned": 1,
+    "evidence": [
+      {
+        "coffee_machine": true,
+        "confidence": 0.9,
+        "reason": "Visible black Nespresso machine on the counter"
+      }
+    ]
+  },
+  {
+    "hotel": "Masaryk Dormitory",
+    "coffee_machine_present": true,
+    "highest_confidence": 0.9,
+    "positive_photos": 1,
+    "photos_scanned": 1,
+    "evidence": [
+      {
+        "coffee_machine": true,
+        "confidence": 0.9,
+        "reason": "White pod coffee maker with a visible capsule slot on the cabinet near the television"
+      }
+    ]
+  },
+  {
+    "hotel": "Hotel Atlantic Prague Old Town",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 0,
+    "evidence": []
+  },
+  {
+    "hotel": "Hapimag Resort Prague",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 0,
+    "evidence": []
+  },
+  {
+    "hotel": "Mariapoli Center - Accommodation in a quiet environment",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 0,
+    "evidence": []
+  }
+]

@@ -1,0 +1,3869 @@
+{
+  "search_metadata": {
+    "id": "6a21299600a19752c844546c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/qNrWHFSF-LTNdWSrAs_21g/6a21299600a19752c844546c.json",
+    "created_at": "2026-06-04T07:30:30.658Z",
+    "processed_at": "2026-06-04T07:30:30.659Z",
+    "google_hotels_url": "https://www.google.com/travel/search?q=Prague+hotels&hl=en&gl=cz",
+    "raw_html_file": "https://serpapi.com/searches/qNrWHFSF-LTNdWSrAs_21g/6a21299600a19752c844546c.html",
+    "prettify_html_file": "https://serpapi.com/searches/qNrWHFSF-LTNdWSrAs_21g/6a21299600a19752c844546c.prettify",
+    "total_time_taken": {
+      "float": 1.6847269535064697
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Prague hotels",
+    "gl": "cz",
+    "hl": "en",
+    "currency": "USD",
+    "check_in_date": "2026-06-05",
+    "check_out_date": "2026-06-06",
+    "adults": 2,
+    "children": 0,
+    "hotel_class": "3"
+  },
+  "search_information": {
+    "total_results": 6
+  },
+  "brands": [
+    {
+      "id": 33,
+      "name": "Accor Live Limitless",
+      "children": [
+        {
+          "id": 8,
+          "name": "Fairmont Hotels and Resorts"
+        },
+        {
+          "id": 21,
+          "name": "Ibis"
+        },
+        {
+          "id": 94,
+          "name": "Mama Shelter"
+        },
+        {
+          "id": 142,
+          "name": "MGallery"
+        },
+        {
+          "id": 47,
+          "name": "Novotel"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "name": "B&B Hotels"
+    },
+    {
+      "id": 182,
+      "name": "Barceló Hotel Group",
+      "children": [
+        {
+          "id": 185,
+          "name": "Occidental Hotels & Resorts"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Best Western International",
+      "children": [
+        {
+          "id": 155,
+          "name": "Best Western"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Choice Hotels",
+      "children": [
+        {
+          "id": 29,
+          "name": "Clarion"
+        },
+        {
+          "id": 27,
+          "name": "Comfort"
+        }
+      ]
+    },
+    {
+      "id": 466,
+      "name": "Fattal Hotel Group",
+      "children": [
+        {
+          "id": 467,
+          "name": "NYX hotels"
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "name": "Four Seasons"
+    },
+    {
+      "id": 28,
+      "name": "Hilton Honors",
+      "children": [
+        {
+          "id": 54,
+          "name": "Hilton Hotels & Resorts"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Hyatt",
+      "children": [
+        {
+          "id": 116,
+          "name": "Andaz"
+        },
+        {
+          "id": 349,
+          "name": "JDV by Hyatt"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "IHG Hotels & Resorts",
+      "children": [
+        {
+          "id": 64,
+          "name": "Holiday Inn"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Marriott Bonvoy",
+      "children": [
+        {
+          "id": 86,
+          "name": "Courtyard by Marriott"
+        },
+        {
+          "id": 61,
+          "name": "Marriott Hotels & Resorts"
+        },
+        {
+          "id": 143,
+          "name": "The Luxury Collection"
+        },
+        {
+          "id": 154,
+          "name": "Tribute Portfolio"
+        },
+        {
+          "id": 137,
+          "name": "W Hotels"
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "name": "Melia Hotels International",
+      "children": [
+        {
+          "id": 179,
+          "name": "Innside by Melia"
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "name": "Motel One"
+    },
+    {
+      "id": 169,
+      "name": "NH Hotel Group",
+      "children": [
+        {
+          "id": 171,
+          "name": "NH Collection Hotels"
+        },
+        {
+          "id": 170,
+          "name": "NH Hotels"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Wyndham Hotels & Resorts",
+      "children": [
+        {
+          "id": 50,
+          "name": "Ramada"
+        },
+        {
+          "id": 150,
+          "name": "Wyndham"
+        }
+      ]
+    }
+  ],
+  "ads": [
+    {
+      "name": "Hotel Atlantic Prague Old Town",
+      "source": "Expedia.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/ac238c97-1652-4830-8da8-bb8d8883af88.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjtgq-niO2UAxVWWEcBHQR9AtUYACICCAEQARoCcXU&co=1&ase=2&gclid=EAIaIQobChMI7YKvp4jtlAMVVlhHAR0EfQLVEA0YASABEgJjwfD_BwE&cid=CAASuwHkaHboPueqPPQpCGOtxiXaqtLIx6xSE0J-lwSAWt97ureBJsOJJQJjnyXSQbDVed4L_MgSjyq5rXGPeCtpy6Qp2-EDjDFSzbbzjTG0Uut8XbEKQNQT-pqWlyMmA-z94RVYYMJgzoYzr0l9Zpt_LxEQwYuEyCWzOBjpTyj47AtapT4Aiv-VkTeHW2XESY0j3W_7zJ3K5AV4BpmcwkHSs5U7NfYexfRYTDPhRbdVoqMmVRqOTVM_qPGlw7zY&category=acrcp_v1_48&sig=AOD64_2VwJCHdbvx_sViHbOoFOuMRBzRvA&adurl=",
+      "property_token": "CgoI1Zf56eOd3LBDEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=CgoI1Zf56eOd3LBDEAE&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.089533,
+        "longitude": 14.431536000000001
+      },
+      "hotel_class": 3,
+      "overall_rating": 4.1,
+      "reviews": 1213,
+      "price": "$161",
+      "extracted_price": 161,
+      "amenities": [
+        "Pet-friendly",
+        "Parking",
+        "Free Wi-Fi",
+        "Free breakfast"
+      ]
+    },
+    {
+      "name": "Hapimag Resort Prague",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjtgq-niO2UAxVWWEcBHQR9AtUYACICCAEQAxoCcXU&co=1&ase=2&gclid=EAIaIQobChMI7YKvp4jtlAMVVlhHAR0EfQLVEA0YAiABEgLdIvD_BwE&cid=CAASuwHkaHboPueqPPQpCGOtxiXaqtLIx6xSE0J-lwSAWt97ureBJsOJJQJjnyXSQbDVed4L_MgSjyq5rXGPeCtpy6Qp2-EDjDFSzbbzjTG0Uut8XbEKQNQT-pqWlyMmA-z94RVYYMJgzoYzr0l9Zpt_LxEQwYuEyCWzOBjpTyj47AtapT4Aiv-VkTeHW2XESY0j3W_7zJ3K5AV4BpmcwkHSs5U7NfYexfRYTDPhRbdVoqMmVRqOTVM_qPGlw7zY&category=acrcp_v1_48&sig=AOD64_1udf2VA2T2DS9uRrYVknR_WnRd4A&adurl=",
+      "property_token": "CgsI2bfE0Ie17vrLARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=CgsI2bfE0Ie17vrLARAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.079617999999996,
+        "longitude": 14.429098000000002
+      },
+      "hotel_class": 3,
+      "overall_rating": 4.8,
+      "reviews": 362,
+      "price": "$291",
+      "extracted_price": 291,
+      "amenities": [
+        "Pet-friendly",
+        "Free Wi-Fi"
+      ]
+    },
+    {
+      "name": "Mariapoli Center - Accommodation in a quiet environment",
+      "source": "Agoda",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/b13642de-d476-41bd-8254-3edc2e567aa6.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjtgq-niO2UAxVWWEcBHQR9AtUYACICCAEQBRoCcXU&co=1&ase=2&gclid=EAIaIQobChMI7YKvp4jtlAMVVlhHAR0EfQLVEA0YAyABEgKFX_D_BwE&cid=CAASuwHkaHboPueqPPQpCGOtxiXaqtLIx6xSE0J-lwSAWt97ureBJsOJJQJjnyXSQbDVed4L_MgSjyq5rXGPeCtpy6Qp2-EDjDFSzbbzjTG0Uut8XbEKQNQT-pqWlyMmA-z94RVYYMJgzoYzr0l9Zpt_LxEQwYuEyCWzOBjpTyj47AtapT4Aiv-VkTeHW2XESY0j3W_7zJ3K5AV4BpmcwkHSs5U7NfYexfRYTDPhRbdVoqMmVRqOTVM_qPGlw7zY&category=acrcp_v1_48&sig=AOD64_0tMi1PRQY3Sv0IWJbS_EZbyB589w&adurl=",
+      "property_token": "CgsIwqHqg_mk8ZKuARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=CgsIwqHqg_mk8ZKuARAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.145540999999994,
+        "longitude": 14.580565
+      },
+      "hotel_class": 3,
+      "overall_rating": 4.5,
+      "reviews": 165,
+      "price": "$141",
+      "extracted_price": 141,
+      "amenities": [
+        "Wi-Fi",
+        "Free breakfast"
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "type": "hotel",
+      "name": "Hotel Atlantic Prague Old Town",
+      "description": "Unfussy rooms in a casual hotel with a restaurant, a bar & billiards, plus free breakfast.",
+      "link": "https://www.hotel-atlantic.cz/",
+      "property_token": "ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0895333,
+        "longitude": 14.4315362
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "165 US$",
+        "extracted_lowest": 165,
+        "before_taxes_fees": "143 US$",
+        "extracted_before_taxes_fees": 143
+      },
+      "total_rate": {
+        "lowest": "165 US$",
+        "extracted_lowest": 165,
+        "before_taxes_fees": "143 US$",
+        "extracted_before_taxes_fees": 143
+      },
+      "nearby_places": [
+        {
+          "name": "The Powder Tower",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Náměstí Republiky",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "29 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "45 min"
+            }
+          ]
+        },
+        {
+          "name": "Café Imperial",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "3-star hotel",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHFJ-GoJ02jT6gKK97Le3eIunF_ENY1eDITVEcp8YVEu3KsDsm1kF_ZP9OfqTjx7yT-JRZ8fE9L1_K6zVHpj0rRj-UPIG5mZDnXMNhacAvi1faMOLS_yzvMxDkuBMzV9wv-Exv8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHFJ-GoJ02jT6gKK97Le3eIunF_ENY1eDITVEcp8YVEu3KsDsm1kF_ZP9OfqTjx7yT-JRZ8fE9L1_K6zVHpj0rRj-UPIG5mZDnXMNhacAvi1faMOLS_yzvMxDkuBMzV9wv-Exv8=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHPhgdd0RFtwva1Y8uzBA5dH7wCe4cmGCLbDCI2sM130zkGS7HoiE0Gog0gyqVBmS26_WiCaFkporvvEPwHapBNZvgk_189wspFe2a1ss5wDfGu3IBJyHgAhxacWBvl7zMs9CuisA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHPhgdd0RFtwva1Y8uzBA5dH7wCe4cmGCLbDCI2sM130zkGS7HoiE0Gog0gyqVBmS26_WiCaFkporvvEPwHapBNZvgk_189wspFe2a1ss5wDfGu3IBJyHgAhxacWBvl7zMs9CuisA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFmNs5w8wg3ZgdEVosnFwPp1tOHLfBePjBBKvjnKc_SC_nKNKZug5ryDX2dOuX6tUdI7QZDrV6ZzPGzeu8JgZrc-TnlVkgV2PMnrPDGVeyHADdAqBcZlIhOEjoliag0OIsV6HPrLA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFmNs5w8wg3ZgdEVosnFwPp1tOHLfBePjBBKvjnKc_SC_nKNKZug5ryDX2dOuX6tUdI7QZDrV6ZzPGzeu8JgZrc-TnlVkgV2PMnrPDGVeyHADdAqBcZlIhOEjoliag0OIsV6HPrLA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEZaCi-_6r_jkxW8F6eiv7-Zs4Ulb_TdIMVNkUTTl-FBrfuG96OwQLeJE0pZJTtu5buBfO_JsXcVQN-3b6hgfSRnrox1ySuxC2hr17SOWbQgsXr6JmQXtScCmuWK-YI8DwZtIZqiw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEZaCi-_6r_jkxW8F6eiv7-Zs4Ulb_TdIMVNkUTTl-FBrfuG96OwQLeJE0pZJTtu5buBfO_JsXcVQN-3b6hgfSRnrox1ySuxC2hr17SOWbQgsXr6JmQXtScCmuWK-YI8DwZtIZqiw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGpy36hai2bKb0q967cHk1eHD7ZkbwXxRduVHdwvoIOYt-aIBZBhHgLXDjk1hU7gCTLuIKHEE8ZtA3FVqt4jy0ydcoLgvd3cbuQDQpuh5wnWmB626B6K6uhPhFGdV6f3kJ0WEslNA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGpy36hai2bKb0q967cHk1eHD7ZkbwXxRduVHdwvoIOYt-aIBZBhHgLXDjk1hU7gCTLuIKHEE8ZtA3FVqt4jy0ydcoLgvd3cbuQDQpuh5wnWmB626B6K6uhPhFGdV6f3kJ0WEslNA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFH9B642ZSbECmhcEu85eQbD-Ml5_BQsWzr33PT0fW4Va5mq6URs33d93cSy3eEcq_UwMnOKJ377hH9F_K0S7ubZIxpBro-ZO0OweApdE49BqwUflFsWEYSoQwY46EA6s9eTeCCwg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFH9B642ZSbECmhcEu85eQbD-Ml5_BQsWzr33PT0fW4Va5mq6URs33d93cSy3eEcq_UwMnOKJ377hH9F_K0S7ubZIxpBro-ZO0OweApdE49BqwUflFsWEYSoQwY46EA6s9eTeCCwg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFTpA-jO5UhjzF_TtbdmEJGoFh03s8fh8qSCTkqppFWM8LrdAcWvwINzcnDF5zub28IgvfK6fABxM4rKuYpJfUAmMlQeH6KxB65n9DynvqvPOKUxf90DGQZ4xuI38WIY8abUaQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFTpA-jO5UhjzF_TtbdmEJGoFh03s8fh8qSCTkqppFWM8LrdAcWvwINzcnDF5zub28IgvfK6fABxM4rKuYpJfUAmMlQeH6KxB65n9DynvqvPOKUxf90DGQZ4xuI38WIY8abUaQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEGJknvlw9P6YONag6fWMxW3nhCUKZm1YR8q2aVn8EnxU4v_x9q_qdyIHOk7v-_19rGwSFFwk-SZkwZQgTnvRJQeov9x_tYrjPUBtUsuyY08_cdkSFztksqOv_gTLjnC7OR9CE-=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEGJknvlw9P6YONag6fWMxW3nhCUKZm1YR8q2aVn8EnxU4v_x9q_qdyIHOk7v-_19rGwSFFwk-SZkwZQgTnvRJQeov9x_tYrjPUBtUsuyY08_cdkSFztksqOv_gTLjnC7OR9CE-=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEYgfPNzTLsyVjgLy8e8xO-CueSJ0rUAaQm36pV_nok5rihqPcC2dmJ_QFIwM_8vxTR9ygbyZH_WvaYVOlGDgEONGndTf3pwYiX1BSzCUr-x4rhqV45ItxB5XTj8jGTttUgzfB_=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEYgfPNzTLsyVjgLy8e8xO-CueSJ0rUAaQm36pV_nok5rihqPcC2dmJ_QFIwM_8vxTR9ygbyZH_WvaYVOlGDgEONGndTf3pwYiX1BSzCUr-x4rhqV45ItxB5XTj8jGTttUgzfB_=s10000"
+        }
+      ],
+      "overall_rating": 4.1,
+      "reviews": 1213,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 519
+        },
+        {
+          "stars": 4,
+          "count": 409
+        },
+        {
+          "stars": 3,
+          "count": 184
+        },
+        {
+          "stars": 2,
+          "count": 46
+        },
+        {
+          "stars": 1,
+          "count": 55
+        }
+      ],
+      "location_rating": 4.9,
+      "reviews_breakdown": [
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 81,
+          "positive": 58,
+          "negative": 13,
+          "neutral": 10,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 94,
+          "positive": 85,
+          "negative": 3,
+          "neutral": 6,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 87,
+          "positive": 62,
+          "negative": 14,
+          "neutral": 11,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 71,
+          "positive": 48,
+          "negative": 19,
+          "neutral": 4,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB"
+        },
+        {
+          "name": "Restaurant",
+          "description": "Restaurant",
+          "total_mentioned": 36,
+          "positive": 26,
+          "negative": 6,
+          "neutral": 4,
+          "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB"
+        },
+        {
+          "name": "Air Conditioning",
+          "description": "Air conditioning",
+          "total_mentioned": 19,
+          "positive": 0,
+          "negative": 19,
+          "neutral": 0,
+          "category_token": "qVqcUHica1yRnFiSmp5fVDl5g2NmkUJyfl5KZklmfl5mXjoTWMQZSQQAybES3w",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qVqcUHica1yRnFiSmp5fVDl5g2NmkUJyfl5KZklmfl5mXjoTWMQZSQQAybES3w&engine=google_hotels_reviews&hl=en&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Pet-friendly",
+        "Bar",
+        "Restaurant",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcI1Zf56eOd3LBDGgsvZy8xdGN3azhsXxAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Hapimag Resort Prague",
+      "description": "Bright studios & 1-bedroom apartments in a relaxed hotel set in a grand art nouveau building.",
+      "link": "https://www.hapimag.com/prag",
+      "property_token": "ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0796182,
+        "longitude": 14.429097700000002
+      },
+      "check_in_time": "4:00 PM",
+      "check_out_time": "10:00 AM",
+      "rate_per_night": {
+        "lowest": "262 US$",
+        "extracted_lowest": 262,
+        "before_taxes_fees": "229 US$",
+        "extracted_before_taxes_fees": 229
+      },
+      "total_rate": {
+        "lowest": "262 US$",
+        "extracted_lowest": 262,
+        "before_taxes_fees": "229 US$",
+        "extracted_before_taxes_fees": 229
+      },
+      "nearby_places": [
+        {
+          "name": "Wenceslas Square",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        },
+        {
+          "name": "Muzeum",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "29 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "41 min"
+            }
+          ]
+        },
+        {
+          "name": "Husinec restaurace",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "3-star hotel",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF-0IEOez3MOnsiFR1YpoAVdnxgFEths622UA4bc2WsnK38Vm8nYXGxIQm_9rK2Wk4v48Ds4mdjce1HPmMqZQAoWc3R3E6w-qkQIrWnW1_tmwQNLL_RoCyM0fMefFa9AZCoOfeX=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF-0IEOez3MOnsiFR1YpoAVdnxgFEths622UA4bc2WsnK38Vm8nYXGxIQm_9rK2Wk4v48Ds4mdjce1HPmMqZQAoWc3R3E6w-qkQIrWnW1_tmwQNLL_RoCyM0fMefFa9AZCoOfeX=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFFInZJT9u0uMd0-cbI2wnM876RyXEQ1kU7A10s60PbFAWDE-NKDd4htlL-t-BlDXm1ktBrbruIYysyS0jHSPhCiPMqZFr0DXV4WHFewzKRuyHJVrZFCyQ3K8Wzt0QhghkxULAZlQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFFInZJT9u0uMd0-cbI2wnM876RyXEQ1kU7A10s60PbFAWDE-NKDd4htlL-t-BlDXm1ktBrbruIYysyS0jHSPhCiPMqZFr0DXV4WHFewzKRuyHJVrZFCyQ3K8Wzt0QhghkxULAZlQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFwm5_xbgcV76V8dRYXm3fJ7PZHdfJv6GTcBOjDDwFDXBwB5lA17egIAlt3NDvPQSNzPjOSru6aLUZ65Znv3Jsm_9poB0K41bYxOeBCz099-MzECFdpI_lii9TUIVZas_ebLFPFSyqfSeE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFwm5_xbgcV76V8dRYXm3fJ7PZHdfJv6GTcBOjDDwFDXBwB5lA17egIAlt3NDvPQSNzPjOSru6aLUZ65Znv3Jsm_9poB0K41bYxOeBCz099-MzECFdpI_lii9TUIVZas_ebLFPFSyqfSeE=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFIeS0ziYj3Fq2SsqY70TaOeRty7E9HqQgk3kiuruojE3fXbOUKD5UkNkaQs1q_yBbnjqzxczPRts5Dxc4mPjHlQRhHbcV-tpavGI2UCIqB28WGCT6kKoQ3Zu1tUFWKqwe1LAEmDcUDM5Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFIeS0ziYj3Fq2SsqY70TaOeRty7E9HqQgk3kiuruojE3fXbOUKD5UkNkaQs1q_yBbnjqzxczPRts5Dxc4mPjHlQRhHbcV-tpavGI2UCIqB28WGCT6kKoQ3Zu1tUFWKqwe1LAEmDcUDM5Q=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGPLELqXTUs9yVLkoukR3jRITVqpr8DH7YRKCKzCWGCz_vgHsXh5ejI1b-HFB6_93h3gdLC0YsQcmPgM0D8RWoSlMWvFG2cyFb_sbawfjMVe3YWonvIK4FjNpB5HjA5wVfGCInAXg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGPLELqXTUs9yVLkoukR3jRITVqpr8DH7YRKCKzCWGCz_vgHsXh5ejI1b-HFB6_93h3gdLC0YsQcmPgM0D8RWoSlMWvFG2cyFb_sbawfjMVe3YWonvIK4FjNpB5HjA5wVfGCInAXg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7B8Jn0cotj4I4rq-silS1r9Y3329AxQFFeY0fBcUVppRGRnPzUZXLt_eKPCXE4vh1gDuiv36Jtoq1RJXcz8SpKi4I2C70kNLf28hoXZQ86ZigDdaiEmHhm6quD4U9yGT6H5Qp7w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7B8Jn0cotj4I4rq-silS1r9Y3329AxQFFeY0fBcUVppRGRnPzUZXLt_eKPCXE4vh1gDuiv36Jtoq1RJXcz8SpKi4I2C70kNLf28hoXZQ86ZigDdaiEmHhm6quD4U9yGT6H5Qp7w=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGTmqpLJ3uvk5YjzIdby8d_Mbum0UQIkCUsQnzfFmd4omPe9J-upTHnrNz86jMsPa-JDSX0TCR4Ux7oXMaXZkENHM2FdP4OVnWPiS3vTrhteHtviXEK3mh_5dYlWKFnElD-_xVQobqd_aM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGTmqpLJ3uvk5YjzIdby8d_Mbum0UQIkCUsQnzfFmd4omPe9J-upTHnrNz86jMsPa-JDSX0TCR4Ux7oXMaXZkENHM2FdP4OVnWPiS3vTrhteHtviXEK3mh_5dYlWKFnElD-_xVQobqd_aM=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/wz3pu-G_BKyC5gqHfTRZzlbYU6HvTO_dQS-3QcmV6wB7niNM-93xYzkXnle_52JJbD1UxLZ6_xQpTPp-KKO2gtCxjWYXES10YY9VxVlSgLIkmmn2t3mFtYO2aKKbbmZISg1PZ3qmvSqtc68Xwbw7hEez7ShaI4Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/22/ac/fa/caption.jpg?w=1600&h=1100&s=1"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG7oge8-iOYxFcumlfqs5S-i4-dN-RhVzC-lILC5PTVWDhypnKJb6LNGLc7xSAHSEVdn5IO4FkdgM2Px4dlptgd3WQRrfknEdMNMN3Kcp2RCZ0jhPbazeTrR_kS-ZEWJq5pi6rD3w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG7oge8-iOYxFcumlfqs5S-i4-dN-RhVzC-lILC5PTVWDhypnKJb6LNGLc7xSAHSEVdn5IO4FkdgM2Px4dlptgd3WQRrfknEdMNMN3Kcp2RCZ0jhPbazeTrR_kS-ZEWJq5pi6rD3w=s10000"
+        }
+      ],
+      "overall_rating": 4.8,
+      "reviews": 362,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 288
+        },
+        {
+          "stars": 4,
+          "count": 64
+        },
+        {
+          "stars": 3,
+          "count": 7
+        },
+        {
+          "stars": 2,
+          "count": 1
+        },
+        {
+          "stars": 1,
+          "count": 2
+        }
+      ],
+      "location_rating": 4.8,
+      "reviews_breakdown": [
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 18,
+          "positive": 17,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ"
+        },
+        {
+          "name": "Kitchen",
+          "description": "Kitchen",
+          "total_mentioned": 5,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "0AYmPXica1yRnFiSmp5fVDl5uXdmSXJGah4DjAEAtGML9Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=0AYmPXica1yRnFiSmp5fVDl5uXdmSXJGah4DjAEAtGML9Q&engine=google_hotels_reviews&hl=en&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 17,
+          "positive": 16,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 12,
+          "positive": 11,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 7,
+          "positive": 7,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Pet-friendly",
+        "Kitchen",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI2bfE0Ie17vrLARoLL2cvMXRydHQwam4QAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Hotel Planet Prague",
+      "link": "http://planetprague.com/",
+      "property_token": "ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.091133000000006,
+        "longitude": 14.436343100000002
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "10:00 AM",
+      "nearby_places": [
+        {
+          "name": "Charles Bridge",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "7 min"
+            }
+          ]
+        },
+        {
+          "name": "Těšnov",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "28 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "47 min"
+            }
+          ]
+        },
+        {
+          "name": "Lacinka na Florenci",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "3-star hotel",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGJ_lFSeuKVfx8dhEmSQeRK6OmaM9ryjvmqxyhxFSsb4WP9td_qpJmqJv5jGQmMASvbUKbl98cgUzBeu9UW61Vy8R8jF_YMeLQqudCXZ3oeNMDx2oKNVsNs8ScT9IMps55I5f9neQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGJ_lFSeuKVfx8dhEmSQeRK6OmaM9ryjvmqxyhxFSsb4WP9td_qpJmqJv5jGQmMASvbUKbl98cgUzBeu9UW61Vy8R8jF_YMeLQqudCXZ3oeNMDx2oKNVsNs8ScT9IMps55I5f9neQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7wCviCHct45bk9BL4x0T-7ray22wu8El32bwNsPZ3U3FYCYaphuFa4eQhSuKCcwX28PNzPmL92mI4acMloNEp2h6J0M9lsk3kPwL548mNF1OaLytO1PnXdG6FsWoP1rDf2MBT=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7wCviCHct45bk9BL4x0T-7ray22wu8El32bwNsPZ3U3FYCYaphuFa4eQhSuKCcwX28PNzPmL92mI4acMloNEp2h6J0M9lsk3kPwL548mNF1OaLytO1PnXdG6FsWoP1rDf2MBT=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFXUW9rQY4gHw9pCfdcUooljpc1JbFCP19ksuLBh0sS3V7rf17rYXCXs54jY5tErwwC1g0I48q3yk_KQ9XtQfIXH4kVj_VknVrvRvSfnPEm6ac07lXmhIFFlCH_EKaoKBrdrmxQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFXUW9rQY4gHw9pCfdcUooljpc1JbFCP19ksuLBh0sS3V7rf17rYXCXs54jY5tErwwC1g0I48q3yk_KQ9XtQfIXH4kVj_VknVrvRvSfnPEm6ac07lXmhIFFlCH_EKaoKBrdrmxQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEhu4u8MiHfEKjP3Yo7K9ZRAUBR3vaLWxLv9D02KKnBsBgUNaltkCNpZr9y_4_JT43eozXZiu1v4xaqKdwXgQ7cRLnQkxo97KprODyj9898YOQvYlI2Ku3gVLzvnOTa7AkI3A72mg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEhu4u8MiHfEKjP3Yo7K9ZRAUBR3vaLWxLv9D02KKnBsBgUNaltkCNpZr9y_4_JT43eozXZiu1v4xaqKdwXgQ7cRLnQkxo97KprODyj9898YOQvYlI2Ku3gVLzvnOTa7AkI3A72mg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHfWREKfHorkov5JcMnMX6OQsSgnTwixbg6n4EmjYT_EbhJOas8LWAxEi3l50AEePUBu74REA9Iz4zV79ggX2K7LHzMrv8m-rlJuDK_A01Babo2gVv_DsIdkQ3hx9tigZgrPlGwCg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHfWREKfHorkov5JcMnMX6OQsSgnTwixbg6n4EmjYT_EbhJOas8LWAxEi3l50AEePUBu74REA9Iz4zV79ggX2K7LHzMrv8m-rlJuDK_A01Babo2gVv_DsIdkQ3hx9tigZgrPlGwCg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE-VhZQSrtef-tVJ9vkmHPrbhE5cIz07nxr8PhAR9uF2wFj5TTdV82ZoBYSo3DFCnoZoRjIWlthAoaws655K_06YM13-ZRwBacPnjpOtJxDixNujNwP9YWLwjJb2I4qcq49tFYH=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE-VhZQSrtef-tVJ9vkmHPrbhE5cIz07nxr8PhAR9uF2wFj5TTdV82ZoBYSo3DFCnoZoRjIWlthAoaws655K_06YM13-ZRwBacPnjpOtJxDixNujNwP9YWLwjJb2I4qcq49tFYH=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE8f7HiQCboqzYQrbzNy8NfRm-DPHljagNc1ooz4dknPxdaWezOlUN3RhAiS5spgh9MiA_vV3Vy2NJBXKHNATcVM38I7yx_rXAIUi7EeKMISaw9q6XxicTtwEUwbonsgUmczGq2Qg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE8f7HiQCboqzYQrbzNy8NfRm-DPHljagNc1ooz4dknPxdaWezOlUN3RhAiS5spgh9MiA_vV3Vy2NJBXKHNATcVM38I7yx_rXAIUi7EeKMISaw9q6XxicTtwEUwbonsgUmczGq2Qg=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/-3dutmU-x_qmRZeYGWDB5pb8cUz8-tmqyACOKM65P0hG761GoQ4P_qSkzmpaoF75lqIfTU6hxXx-D545HzpNtbbmbV0Au1RmnSqRyf2EtFZdSm9GSIPGlfC9gV0TJj0q1Fuiqtf3S5OfzjPqbv4xtTBYvM1a1Pw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/15/c9/15c9607d982021dbe53a69d3d60ab7276f9be101.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFRWRibqPrSQfgxVQFlFIWm10_l0MKDFqnXgogb54g492mzYrlQO7Dlgc4dLpgbWjQV-B-XMcUt4mGJYc4cz2axgOXSGocr52Qs9s05rrAK8EcYepemTGx3skHdke4eDPpFVc_3EQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFRWRibqPrSQfgxVQFlFIWm10_l0MKDFqnXgogb54g492mzYrlQO7Dlgc4dLpgbWjQV-B-XMcUt4mGJYc4cz2axgOXSGocr52Qs9s05rrAK8EcYepemTGx3skHdke4eDPpFVc_3EQ=s10000"
+        }
+      ],
+      "overall_rating": 4.7,
+      "reviews": 139,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 111
+        },
+        {
+          "stars": 4,
+          "count": 18
+        },
+        {
+          "stars": 3,
+          "count": 3
+        },
+        {
+          "stars": 2,
+          "count": 5
+        },
+        {
+          "stars": 1,
+          "count": 2
+        }
+      ],
+      "location_rating": 4.5,
+      "reviews_breakdown": [
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 27,
+          "positive": 25,
+          "negative": 2,
+          "neutral": 0,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 27,
+          "positive": 25,
+          "negative": 2,
+          "neutral": 0,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB"
+        },
+        {
+          "name": "Family",
+          "description": "Family friendly",
+          "total_mentioned": 5,
+          "positive": 5,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "fLxeNnica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJcMyiAAAEmQOsQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=fLxeNnica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJcMyiAAAEmQOsQ&engine=google_hotels_reviews&hl=en&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 23,
+          "positive": 21,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB"
+        },
+        {
+          "name": "TV",
+          "description": "Room entertainment",
+          "total_mentioned": 5,
+          "positive": 3,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "ujBrSXica1yRnFiSmp5fVDl5U1B-fq5Cal5JalFJYmZeLpDFsCgkDAAGnA5U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=ujBrSXica1yRnFiSmp5fVDl5U1B-fq5Cal5JalFJYmZeLpDFsCgkDAAGnA5U&engine=google_hotels_reviews&hl=en&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB"
+        },
+        {
+          "name": "Accessibility",
+          "description": "Accessibility",
+          "total_mentioned": 5,
+          "positive": 2,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "RQHLCHica1yRnFiSmp5fVDl5rWNycmpxcWZSZk5mSSUDKhcAZcgRBQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=RQHLCHica1yRnFiSmp5fVDl5rWNycmpxcWZSZk5mSSUDKhcAZcgRBQ&engine=google_hotels_reviews&hl=en&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Wi-Fi",
+        "Parking",
+        "Air conditioning",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI-Y_cqNWvufGSARoNL2cvMTFqOG0zd3BtchAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Mariapoli Center - Accommodation in a quiet environment",
+      "link": "https://www.centrummariapoli.cz/",
+      "property_token": "ChgIwqHqg_mk8ZKuARoLL2cvMXRkNzBxcGgQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChgIwqHqg_mk8ZKuARoLL2cvMXRkNzBxcGgQAQ&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.1455409,
+        "longitude": 14.5805651
+      },
+      "check_in_time": "2:00 PM",
+      "rate_per_night": {
+        "lowest": "163 US$",
+        "extracted_lowest": 163,
+        "before_taxes_fees": "141 US$",
+        "extracted_before_taxes_fees": 141
+      },
+      "total_rate": {
+        "lowest": "163 US$",
+        "extracted_lowest": 163,
+        "before_taxes_fees": "141 US$",
+        "extracted_before_taxes_fees": 141
+      },
+      "nearby_places": [
+        {
+          "name": "Vinořský hřbitov",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "41 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "1 hr 24 min"
+            }
+          ]
+        },
+        {
+          "name": "Pizzerie Antonio U Černínů",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "3-star hotel",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG_WIBKRCAfDlJVzHqKUtMlyZcyvcr1Ei3oYG9Pq57fu_vAUjnVbOtsaqtx8LzJxDpvAL0ZcpMOScWUHZzHkkjOEURX0UDOmuZbi03AOUzwE6DnfC7GvX-vcKJoM0if2FyvhHB2=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG_WIBKRCAfDlJVzHqKUtMlyZcyvcr1Ei3oYG9Pq57fu_vAUjnVbOtsaqtx8LzJxDpvAL0ZcpMOScWUHZzHkkjOEURX0UDOmuZbi03AOUzwE6DnfC7GvX-vcKJoM0if2FyvhHB2=s10000"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/xu76EVEoKyT6uw1x6N-MbyOuVEJERyJ941p6tD6tSJjY8bfIInbz7iHdpptcL2Sklu562i8SVLSob31-cHfUnKROV9d_4_VrehLnenvNoM1csY5KDx6ooWk0oVQUz-Acw29V3bFCqbIW8Qu_Q5xbjaRQV9b1sXw=s287-w287-h192-n-k-no-v1",
+          "original_image": "http://q-xx.bstatic.com/xdata/images/hotel/max500/605385420.jpg?k=d3a0362bb7f4b3913a7be03dd0f0b8c7a9b9a5915add60dff8236e7c7c85f5a5&o="
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/CIT-uZHJ0pL9bLQHF3mdNI8o8Vn6f5fOkKSWmZONr6QXC8nzGl6n3b4kIKvtsEUuiXYR8xXoGDnJyyL51tf0iF-srcVW2nqTIouL3YjnBLu2a9pxjIsDHMtOcvYwfOPFRVxm0FRXo91S_2bZAKaY53-YUMOZMsc=s287-w287-h192-n-k-no-v1",
+          "original_image": "http://q-xx.bstatic.com/xdata/images/hotel/max500/677303480.jpg?k=8c6318ed16598616a0f7a71e13c139722df092bc71b721d32d0ab3eccb5f8eea&o="
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHU-4ymyylzlFngqeLH6qxtvB-85QU6O8hlHEqWijbH378F2m-5anOr75m6jypEj01mUg5yoXoOyTK6LFv-oE3lP4QCSJlOZQg_lnL_HMcXma2kxmtXS4vh9tSbVtAly4GSMJCzCZC4nqQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHU-4ymyylzlFngqeLH6qxtvB-85QU6O8hlHEqWijbH378F2m-5anOr75m6jypEj01mUg5yoXoOyTK6LFv-oE3lP4QCSJlOZQg_lnL_HMcXma2kxmtXS4vh9tSbVtAly4GSMJCzCZC4nqQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEdx2xhGJ5G_1xKeJ6pyxkeBPx5-jGwUcQrKBKMh0IL6UCPFE5uZtB5gGG14ray6VY_Ud8sQhWbt6rOfcfqJi1PtQj7dTFyz_eFNVb8lrmMtEgABQ8P-uCajc4cNavgK8W840Dv=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEdx2xhGJ5G_1xKeJ6pyxkeBPx5-jGwUcQrKBKMh0IL6UCPFE5uZtB5gGG14ray6VY_Ud8sQhWbt6rOfcfqJi1PtQj7dTFyz_eFNVb8lrmMtEgABQ8P-uCajc4cNavgK8W840Dv=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/8gf3UiRJ-Lkea1Op5OnUVFhaZ9ihbzoYsZk4aLGaUf-w4g_4VjlcZ97bVdqw9Y5X5pzXrc3mpViMmHSQrPISFQIuw-sfD6-VdlwjXlouReP8UH7O9JtI1M-26pLMLuHsg_2W60Ks566c771Dzg82iw4DyggSEhM=s287-w287-h192-n-k-no-v1",
+          "original_image": "http://q-xx.bstatic.com/xdata/images/hotel/max500/572861724.jpg?k=12e017aeb095ae4da059223cb48ffafe0ed9fa6a4b13a33b185614e524aa825f&o="
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/ezPihQEvSBDXn4UpdHe3K-t7FARa7TadoSieWqL9H_voLVGA2aK9vN5r961SnEaJmQF1qpFOo3z9qU3sFdnBq-nFH4W3FctcnnGIHmskMXULe2dJoRWQnGoJwejZILXEFHr8uKIUeEhPhZ5lvhTFVH9Q-fhmIg=s287-w287-h192-n-k-no-v1",
+          "original_image": "http://q-xx.bstatic.com/xdata/images/hotel/max500/572974643.jpg?k=6c2d409e3e48d5ab7351821ef395c592219eb9dcc39abb9ff016ec4a645f273d&o="
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF7AumU-luRwg4shI7RMURYof_Ti1xIwq_TdK5OyhCQ8VO-RWNOV1KfUKnkieTIV92oE5L-2QwslNnEytzG9x5vk-j4j-WS6HC9yedHhKee-6xQBGDPbliPJqzZLcqSzI4hqEOlC3A6JmQl=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF7AumU-luRwg4shI7RMURYof_Ti1xIwq_TdK5OyhCQ8VO-RWNOV1KfUKnkieTIV92oE5L-2QwslNnEytzG9x5vk-j4j-WS6HC9yedHhKee-6xQBGDPbliPJqzZLcqSzI4hqEOlC3A6JmQl=s10000"
+        }
+      ],
+      "overall_rating": 4.5,
+      "reviews": 165,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 113
+        },
+        {
+          "stars": 4,
+          "count": 32
+        },
+        {
+          "stars": 3,
+          "count": 16
+        },
+        {
+          "stars": 2,
+          "count": 1
+        },
+        {
+          "stars": 1,
+          "count": 3
+        }
+      ],
+      "location_rating": 2.6,
+      "amenities": [
+        "Breakfast",
+        "Wi-Fi",
+        "Full-service laundry",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgIwqHqg_mk8ZKuARoLL2cvMXRkNzBxcGgQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgIwqHqg_mk8ZKuARoLL2cvMXRkNzBxcGgQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Marianeum Hotel a školicí středisko",
+      "description": "Simple rooms in an unassuming hotel offering shared kitchens, a restaurant & complimentary Wi-Fi.",
+      "link": "http://www.marianeum.cz/",
+      "property_token": "ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0713681,
+        "longitude": 14.440030499999999
+      },
+      "check_in_time": "2:00 PM",
+      "nearby_places": [
+        {
+          "name": "Wenceslas Square",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "9 min"
+            }
+          ]
+        },
+        {
+          "name": "Jana Masaryka",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "35 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "47 min"
+            }
+          ]
+        },
+        {
+          "name": "Staré Tbilisi gruzínská restaurace (Old Tbilisi Georgian Restaurant)",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "3-star hotel",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF8KctoBq_Lp_oCww5XfYbR812THosxyutfyVnmJutbaWgxk6o7TILgMF83diY_vtpe-P1kupUR3dvnP29tk22pcsX7vV3KWiUR8vieEtkdY-US-ApIh_PwLhoSw6dedYLYIXwP=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF8KctoBq_Lp_oCww5XfYbR812THosxyutfyVnmJutbaWgxk6o7TILgMF83diY_vtpe-P1kupUR3dvnP29tk22pcsX7vV3KWiUR8vieEtkdY-US-ApIh_PwLhoSw6dedYLYIXwP=s10000"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/Zm-qsrkAZnNfUUrh8aE0A1s5WPOwNl4DMhVW8MO5bHMkjDgY9IjT9eGgewOOC4PMFnOL4B3TEla80lJAQx_TrvwyiHsFUxsRSsQJBxvQiK2jYerFiouleG-YuhAkEt6TzXcQssXsDtfufpD_8dtwgPU0DrWiNA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/76/768025/768025a_hb_w_016.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGlhkQHuOqPsCnxw2Sd7Yp1IrVDFkjbv-Qwpyr4dqJFIfvffCGmI_xq9299gTHNhg_mtbNUYPMkPSwW8Acf2_0HbUkXxCtjaDDhL9CIseMKNH8s83XjuU01q9EwG-XJFwsKZMq2=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGlhkQHuOqPsCnxw2Sd7Yp1IrVDFkjbv-Qwpyr4dqJFIfvffCGmI_xq9299gTHNhg_mtbNUYPMkPSwW8Acf2_0HbUkXxCtjaDDhL9CIseMKNH8s83XjuU01q9EwG-XJFwsKZMq2=s10000"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/UQRtHAuFDbGGwrCx0HzZ3X-J45OXDoV_ly68cBBqa7IWj6PCasouRrh60EbO9U4Bgt7TsWZVi-RRzNSk1layN26JHjk6cIb4joL60k7z1zkEhRd3JjAesPNCiK_wp-0aF4THIqDL86dFbYIAD_orL9a9L6ssog=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/76/768025/768025a_hb_w_039.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF3i3d7xsECStkNveTBOsUxNRuF8eYdlu5zpAaZgOSbIu5Qv7oX0wacXY0lUdXYd8EcDPaSt3v_11E3EWfHNSBwSWJjkUOBxLMvAMMt85Q_UZCvRn3sguGxg5xF7D_f-N_Yotyf3A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF3i3d7xsECStkNveTBOsUxNRuF8eYdlu5zpAaZgOSbIu5Qv7oX0wacXY0lUdXYd8EcDPaSt3v_11E3EWfHNSBwSWJjkUOBxLMvAMMt85Q_UZCvRn3sguGxg5xF7D_f-N_Yotyf3A=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGh2rGwESVVIRGX61Ew9MjAC3lzYbfjVFbG0uu5vBdwQoGXnDQewevTNtQvfblx0Gh9y8YLf79T5tsxYtTPVbhVGH1EZmd-Yoijkc-BBwVc64AUxt8hzjfVR7dbVgOe44MysmnC=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGh2rGwESVVIRGX61Ew9MjAC3lzYbfjVFbG0uu5vBdwQoGXnDQewevTNtQvfblx0Gh9y8YLf79T5tsxYtTPVbhVGH1EZmd-Yoijkc-BBwVc64AUxt8hzjfVR7dbVgOe44MysmnC=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH7scb2Tk0H9I-Yndx9-euz30RI2eo5FeyAksu2nunqs1eiJSgU8xnRQRyuRMUnZtsq6TYzD21ZKYU1cI75jjd4gpKPEId4rXrsYI50oPc4MOZpmsrhkTtsYLfTV4sCQ30zigRq=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH7scb2Tk0H9I-Yndx9-euz30RI2eo5FeyAksu2nunqs1eiJSgU8xnRQRyuRMUnZtsq6TYzD21ZKYU1cI75jjd4gpKPEId4rXrsYI50oPc4MOZpmsrhkTtsYLfTV4sCQ30zigRq=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/SBW9uPKbbYGrbiKTsmBq3vYL-Kps8BJN961hGV4NN2CpKYuXQ26jBfZ8gImDpOXb6rkdNGy74RcdpdgyYkR30Km1RE-mjuExp9MQJIg5zQ476GF_v5CHUPoZuAocjdGGnDLVEqFlp4MnLCUSa4bnnN2EQakEsw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/76/768025/768025a_hb_w_036.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/4qbuH7kHQKW6Cz6mPgyMeiPS2P5deO7YXOHrvb90FvqImo0IWG3vFPfC2T7ZiEamEofO3jUuKVJ-Uu5-dbTWXbcw-0lJ2uHWfKWziOdu3r_Hi6MpxLqe2xACsCwZgeM0m7KCM_zvl6f9nNHrs02abQCvrrPKf5w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/76/768025/768025a_hb_w_057.jpg"
+        }
+      ],
+      "overall_rating": 4.1,
+      "reviews": 219,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 110
+        },
+        {
+          "stars": 4,
+          "count": 55
+        },
+        {
+          "stars": 3,
+          "count": 34
+        },
+        {
+          "stars": 2,
+          "count": 8
+        },
+        {
+          "stars": 1,
+          "count": 12
+        }
+      ],
+      "location_rating": 3.9,
+      "reviews_breakdown": [
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 19,
+          "positive": 17,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 17,
+          "positive": 11,
+          "negative": 5,
+          "neutral": 1,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 15,
+          "positive": 13,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 14,
+          "positive": 12,
+          "negative": 0,
+          "neutral": 2,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ"
+        },
+        {
+          "name": "Transit",
+          "description": "Public transit",
+          "total_mentioned": 5,
+          "positive": 5,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "WkMou3ica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJw_IQCAMAE_oO2Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=WkMou3ica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJw_IQCAMAE_oO2Q&engine=google_hotels_reviews&hl=en&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ"
+        },
+        {
+          "name": "Sleep",
+          "description": "Sleep",
+          "total_mentioned": 5,
+          "positive": 1,
+          "negative": 3,
+          "neutral": 1,
+          "category_token": "9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc&engine=google_hotels_reviews&hl=en&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Restaurant",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgImcGt-ayClO6EARoLL2cvMXRmNl9ua3AQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Masaryk Dormitory",
+      "description": "Private & dorm-style accommodations in a neoclassical- hotel with a restaurant & free breakfast.",
+      "link": "http://www.masarykovakolej.cz/",
+      "property_token": "ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.1010047,
+        "longitude": 14.3870087
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "10:00 AM",
+      "nearby_places": [
+        {
+          "name": "Prague Castle",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Thákurova",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "18 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "29 min"
+            }
+          ]
+        },
+        {
+          "name": "Vietnamese Restaurant Dua",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "3-star hotel",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH_7pRm-5YvPRUvopFYFW6zOcoO9wnN6Od4q92gY3wWqic4DhTvS3tBOCnNjabw7TpQe1JwlnbJd9IokNTtFIpfIGOaMuKvBZCKoImzKUqdDabBfosUDAgaDLrP1ePfiF0Xhh3ucA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH_7pRm-5YvPRUvopFYFW6zOcoO9wnN6Od4q92gY3wWqic4DhTvS3tBOCnNjabw7TpQe1JwlnbJd9IokNTtFIpfIGOaMuKvBZCKoImzKUqdDabBfosUDAgaDLrP1ePfiF0Xhh3ucA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF-tgr_symKyyt0R9RlbcOt2__9-i2dYf2zC2rjMtEiSTOeLupxA91OuMtGf39edZVtPO0HlyBBEY0IC88qJ-kMmHFs8uYiz-nl0gDu3--N2FjU5q_6cYcXZcfdZ4kKZP6NEoSo=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF-tgr_symKyyt0R9RlbcOt2__9-i2dYf2zC2rjMtEiSTOeLupxA91OuMtGf39edZVtPO0HlyBBEY0IC88qJ-kMmHFs8uYiz-nl0gDu3--N2FjU5q_6cYcXZcfdZ4kKZP6NEoSo=s10000"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/xQfTVNzqoQmayWMCPHmg4saERWjEIH1sP5nPydsq8TSgN5lOpQiwPq5cPpYkzVTEZBFuKFsHpCdXwJNHC3FayCAOlUvjHfTRQfcd59VOxkltzIc4S7_0DKTKw4XKusOLRgaVY3chvBhf2pgZ9Sv72SpTvoyjKg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/98/982101/982101a_hb_l_005.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHfcjcfFQBizBEVfg5w7pL7agLZUgRrp2isxXJtFy-w3mKbRYZEQSE7s5Bh8uv6I-WJUYihiW6Jyzusy8QPHgfwSPDqFdLvAivFisw5wwU320MEhttMAA_JQ_j1Fg1dscRdmo0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHfcjcfFQBizBEVfg5w7pL7agLZUgRrp2isxXJtFy-w3mKbRYZEQSE7s5Bh8uv6I-WJUYihiW6Jyzusy8QPHgfwSPDqFdLvAivFisw5wwU320MEhttMAA_JQ_j1Fg1dscRdmo0=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE8lDeRbuNeqHdXcm2HVRtNSsSvOpiZZjl0AhuBxya22g7cPKJ5RnkNwnViHKLDYXnkLTI0EsGcYpQmyn4PSfCZj253SHAThueemKbHSrQvR0pIBy2xsqIp0KbhrlQYSnCCEZg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE8lDeRbuNeqHdXcm2HVRtNSsSvOpiZZjl0AhuBxya22g7cPKJ5RnkNwnViHKLDYXnkLTI0EsGcYpQmyn4PSfCZj253SHAThueemKbHSrQvR0pIBy2xsqIp0KbhrlQYSnCCEZg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7OqXcWxHBT8WNKtErBNjodZwR9YvM0pS-BJafszO-yFurB4awOUUZRkRefZMdS0YfAv3Ikq_wCHOhsQZhm0lF92WUUohUpckWit1RIB7PKlmVuEdCAUeG1_GiyQi5qdCCugvTYw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7OqXcWxHBT8WNKtErBNjodZwR9YvM0pS-BJafszO-yFurB4awOUUZRkRefZMdS0YfAv3Ikq_wCHOhsQZhm0lF92WUUohUpckWit1RIB7PKlmVuEdCAUeG1_GiyQi5qdCCugvTYw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEL_u-RU75cLJf0MAZClFDd9LA_MLA1ex-ryXP3mi-Jeltb9YNW-OFWtHSEehtSdv8Vf_4PyOh_YkhBYjoCnA-M6lrYFKszwlah6Z2N_FiaqFZA_ftohVMAz7nNCdxbcJ4H7hrzpA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEL_u-RU75cLJf0MAZClFDd9LA_MLA1ex-ryXP3mi-Jeltb9YNW-OFWtHSEehtSdv8Vf_4PyOh_YkhBYjoCnA-M6lrYFKszwlah6Z2N_FiaqFZA_ftohVMAz7nNCdxbcJ4H7hrzpA=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/nRIz3m4OV-R3nl0z5UIVTQCgljdPqoPK-p4skkzI-MylgdGKz0VlLHGjtF-bA5eQo5rKC8Ogx5w6ShkyZ2nsv8HCGKug8pccGw46_QNlAp6twPNxLJN19Urq4hf5i4fMIU_QCGUp8T2ZJa7TzjRXZjXbU1bn4Zs=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/98/982101/982101a_hb_a_001.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/Re0cOh6baHiPEGNg7CEOVtWXiwCl338Twq-yTXmpzdxPBfGp066Hify7hlzR77xq9pQ50u-Qr-t_paciEwtJYty8opW78FiYn4kOBtD2w0qR6fgxY5LPMyy6pqGq_Y5z76oRWyLrLGS8QGkzR2ZhDOFAmx4Q3w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/b1/02/b10269f6ee98ae6601561dbaa3779f0a04f12805.jpeg"
+        }
+      ],
+      "overall_rating": 3.9,
+      "reviews": 1166,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 467
+        },
+        {
+          "stars": 4,
+          "count": 364
+        },
+        {
+          "stars": 3,
+          "count": 199
+        },
+        {
+          "stars": 2,
+          "count": 71
+        },
+        {
+          "stars": 1,
+          "count": 65
+        }
+      ],
+      "location_rating": 3.3,
+      "reviews_breakdown": [
+        {
+          "name": "Wi-Fi",
+          "description": "Wi-Fi",
+          "total_mentioned": 8,
+          "positive": 3,
+          "negative": 5,
+          "neutral": 0,
+          "category_token": "8xDzSXica1yRnFiSmp5fVDl5aXimrlsmA4QCAIJVCZ0",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=8xDzSXica1yRnFiSmp5fVDl5aXimrlsmA4QCAIJVCZ0&engine=google_hotels_reviews&hl=en&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB"
+        },
+        {
+          "name": "Nightlife",
+          "description": "Nightlife",
+          "total_mentioned": 8,
+          "positive": 5,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "pLe_Cnica1yRnFiSmp5fVDl5pV9mekZJTmZaKgOCCQDpZw2h",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=pLe_Cnica1yRnFiSmp5fVDl5pV9mekZJTmZaKgOCCQDpZw2h&engine=google_hotels_reviews&hl=en&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB"
+        },
+        {
+          "name": "Gym",
+          "description": "Gym",
+          "total_mentioned": 7,
+          "positive": 4,
+          "negative": 1,
+          "neutral": 2,
+          "category_token": "R22FLXica1yRnFiSmp5fVDl5sXtlLgOIAABfUAi7",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=R22FLXica1yRnFiSmp5fVDl5sXtlLgOIAABfUAi7&engine=google_hotels_reviews&hl=en&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB"
+        },
+        {
+          "name": "Kitchen",
+          "description": "Kitchen",
+          "total_mentioned": 12,
+          "positive": 4,
+          "negative": 7,
+          "neutral": 1,
+          "category_token": "r3q71nica1yRnFiSmp5fVDl5uXdmSXJGah4TjAEAtHUL9w",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=r3q71nica1yRnFiSmp5fVDl5uXdmSXJGah4TjAEAtHUL9w&engine=google_hotels_reviews&hl=en&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB"
+        },
+        {
+          "name": "Fitness",
+          "description": "Fitness",
+          "total_mentioned": 7,
+          "positive": 4,
+          "negative": 1,
+          "neutral": 2,
+          "category_token": "_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ&engine=google_hotels_reviews&hl=en&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB"
+        },
+        {
+          "name": "Dining",
+          "description": "Food and Beverage",
+          "total_mentioned": 17,
+          "positive": 12,
+          "negative": 3,
+          "neutral": 2,
+          "category_token": "2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A&engine=google_hotels_reviews&hl=en&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Pet-friendly",
+        "Restaurant",
+        "Full-service laundry",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcI_8Xn9J2e7tp1GgsvZy8xdGQ0NnBmMxAB"
+    }
+  ],
+  "non_matching_properties": [
+    {
+      "type": "hotel",
+      "name": "A&O Prague Rhea",
+      "description": "No-nonsense rooms & dorms in an informal hostel featuring a bar & a shared kitchen.",
+      "link": "https://www.aohostels.com/house/praha-rhea/",
+      "property_token": "ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.079977199999995,
+        "longitude": 14.499324099999997
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "10:00 AM",
+      "rate_per_night": {
+        "lowest": "56 US$",
+        "extracted_lowest": 56,
+        "before_taxes_fees": "50 US$",
+        "extracted_before_taxes_fees": 50
+      },
+      "total_rate": {
+        "lowest": "56 US$",
+        "extracted_lowest": 56,
+        "before_taxes_fees": "50 US$",
+        "extracted_before_taxes_fees": 50
+      },
+      "nearby_places": [
+        {
+          "name": "Plaňanská",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "38 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "57 min"
+            }
+          ]
+        },
+        {
+          "name": "Restaurace Půda",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "4 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "6 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFtOCLho3BOyCp5dvD48oFp4-WJfpGDtwSCA7pfBpD_tiz4Xc_E61ChYZP0mbmiqvxJCS3qbIMyzaWV9I51fMypUujPmNwH8BkNyyrqUXCQt72Ngo5hZPxiC4IjgoC-zSaPmJKcBvrwTS-H=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFtOCLho3BOyCp5dvD48oFp4-WJfpGDtwSCA7pfBpD_tiz4Xc_E61ChYZP0mbmiqvxJCS3qbIMyzaWV9I51fMypUujPmNwH8BkNyyrqUXCQt72Ngo5hZPxiC4IjgoC-zSaPmJKcBvrwTS-H=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHSEQ0wG_6oSHEzX91mrH6JQuYP3x9aIgPjnMgKfdo5CVosI744oaDJwwWL3iYdzc3BF0VU3N3GuB4MAFOSgRoHvmu2vpV_gYE_dvKdQ7qcF4ZACTZRpIyt9YlhqYa-af8DiMUs=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHSEQ0wG_6oSHEzX91mrH6JQuYP3x9aIgPjnMgKfdo5CVosI744oaDJwwWL3iYdzc3BF0VU3N3GuB4MAFOSgRoHvmu2vpV_gYE_dvKdQ7qcF4ZACTZRpIyt9YlhqYa-af8DiMUs=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGGo24U6iEbGJQBpmrF84qHWQowaaDAOJugrODbo5JwJc7PJHW7utjn7LK-0st3WxjF4_FQDeb9_zzEB-FEb4DqRXZxu6Bvz7WCtIBb4jO5yChMr6ZEkDa0pyqSnGH0JSOMNiph=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGGo24U6iEbGJQBpmrF84qHWQowaaDAOJugrODbo5JwJc7PJHW7utjn7LK-0st3WxjF4_FQDeb9_zzEB-FEb4DqRXZxu6Bvz7WCtIBb4jO5yChMr6ZEkDa0pyqSnGH0JSOMNiph=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGWNQSpU5BWcMKtjDTmsUGbckcMgOagE66t496JvZ_tcO5fSjKm8D4T-u10HpCi0Gw4tBCoCuKoTKlc23T1wynVIDmQUrzT1StZS7UqKrbq1rLWdLR-AZIm3RoDJdZt7c3eX33B=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGWNQSpU5BWcMKtjDTmsUGbckcMgOagE66t496JvZ_tcO5fSjKm8D4T-u10HpCi0Gw4tBCoCuKoTKlc23T1wynVIDmQUrzT1StZS7UqKrbq1rLWdLR-AZIm3RoDJdZt7c3eX33B=s10000"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/9AlVrf1bP2PXT8daGBSq52qA5kDhoR21L4RBkDzNGvTgvq2Qd55Mx6YXbmniLxxakrsAZHAVpYLSTUTAzicSbDQ9t-Wrr0mbDjE3kjZrWkoQ9i3i_yF9gBXMf1H2CCHW1N53Ga6Qki4ua4yJezjNWtWz8tyy7dE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/1/0/17/965/732/10923m_P.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHlH4yZbhsInDh1D-bvo5JyepN3-TEauHcBdhUX1ubYrhiF-CofD1a2gtkLEv_MLBfqx48CtBlmuwNcmFRIQXhK7NIZzAhuGj4jMwtZluGGP1vq33txAypGiHds6D4e3xZpYg0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHlH4yZbhsInDh1D-bvo5JyepN3-TEauHcBdhUX1ubYrhiF-CofD1a2gtkLEv_MLBfqx48CtBlmuwNcmFRIQXhK7NIZzAhuGj4jMwtZluGGP1vq33txAypGiHds6D4e3xZpYg0=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGfWA5wQFjtalQ39sqZp77kxfOeZOdlXwm6grZ4n8sg9C484PEZBjLxx443BCRnYi2kyA8KO7gp3uTDMP5HT1Dny9oXcS4WAnxJFeeSzvhAiAA08dLgTNe9I1nhjJTxz4f6Cnvu=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGfWA5wQFjtalQ39sqZp77kxfOeZOdlXwm6grZ4n8sg9C484PEZBjLxx443BCRnYi2kyA8KO7gp3uTDMP5HT1Dny9oXcS4WAnxJFeeSzvhAiAA08dLgTNe9I1nhjJTxz4f6Cnvu=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAERFepur0Kc2f3veJD7DUc0zFbZSCPSqOl3t5VGuh-jKu8Mgpb02Y0ne983ArYdvt1z_RwYOowGl-czLFu1cUSIZmhvqD7KkPN5fwGHlwCdqMLT_LgQmfnWxZE8RcVDS-r6YAB0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAERFepur0Kc2f3veJD7DUc0zFbZSCPSqOl3t5VGuh-jKu8Mgpb02Y0ne983ArYdvt1z_RwYOowGl-czLFu1cUSIZmhvqD7KkPN5fwGHlwCdqMLT_LgQmfnWxZE8RcVDS-r6YAB0=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGcuBPtqO5sVhd9mPIwf8Y1EUhlfHEZP1nRQS0IGQUMzNa7oAIFovjCx0J6YyZUbktjiH-sM8K7MEQPKwpL4pqk_9VI-mawFi_vlGMT-KXq4moRRSGuOnzoF_YOJX6o7zglONMPdQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGcuBPtqO5sVhd9mPIwf8Y1EUhlfHEZP1nRQS0IGQUMzNa7oAIFovjCx0J6YyZUbktjiH-sM8K7MEQPKwpL4pqk_9VI-mawFi_vlGMT-KXq4moRRSGuOnzoF_YOJX6o7zglONMPdQ=s10000"
+        }
+      ],
+      "overall_rating": 4.1,
+      "reviews": 9444,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 5105
+        },
+        {
+          "stars": 4,
+          "count": 2082
+        },
+        {
+          "stars": 3,
+          "count": 900
+        },
+        {
+          "stars": 2,
+          "count": 460
+        },
+        {
+          "stars": 1,
+          "count": 897
+        }
+      ],
+      "location_rating": 3.0,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 813,
+          "positive": 578,
+          "negative": 197,
+          "neutral": 38,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 543,
+          "positive": 360,
+          "negative": 145,
+          "neutral": 38,
+          "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 778,
+          "positive": 563,
+          "negative": 159,
+          "neutral": 56,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ"
+        },
+        {
+          "name": "Accessibility",
+          "description": "Accessibility",
+          "total_mentioned": 157,
+          "positive": 16,
+          "negative": 124,
+          "neutral": 17,
+          "category_token": "HfRzRXica1yRnFiSmp5fVDl5rWNycmpxcWZSZk5mSSUTKhcAZeYRBw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=HfRzRXica1yRnFiSmp5fVDl5rWNycmpxcWZSZk5mSSUTKhcAZeYRBw&engine=google_hotels_reviews&hl=en&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ"
+        },
+        {
+          "name": "Sleep",
+          "description": "Sleep",
+          "total_mentioned": 307,
+          "positive": 65,
+          "negative": 209,
+          "neutral": 33,
+          "category_token": "qkWVwHica1yRnFiSmp5fVDl5aXBOamoBE4QCAIa4Clk",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qkWVwHica1yRnFiSmp5fVDl5aXBOamoBE4QCAIa4Clk&engine=google_hotels_reviews&hl=en&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 368,
+          "positive": 222,
+          "negative": 73,
+          "neutral": 73,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Pet-friendly",
+        "Bar",
+        "Accessible",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI2u-m5ui96-YNGgwvZy8xMTl3bnN6NWgQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Hotel Golden Star",
+      "description": "Relaxed rooms with Wi-Fi & minibars in a baroque property, plus a restaurant & breakfast.",
+      "link": "https://www.hotelgoldenstar.cz/",
+      "property_token": "ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0885597,
+        "longitude": 14.3964786
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "145 US$",
+        "extracted_lowest": 145,
+        "before_taxes_fees": "130 US$",
+        "extracted_before_taxes_fees": 130
+      },
+      "total_rate": {
+        "lowest": "145 US$",
+        "extracted_lowest": 145,
+        "before_taxes_fees": "130 US$",
+        "extracted_before_taxes_fees": 130
+      },
+      "nearby_places": [
+        {
+          "name": "Prague Castle",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Šporkova",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "24 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "53 min"
+            }
+          ]
+        },
+        {
+          "name": "Restaurace U Mlynáře",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGnRIGmRMbgujijkBzVpaJ6lfKPeHH7SH4SiENc5RZouXL6rCqHlKfPhuF5vTsEtEeWqFGdz5bTLmSBcaxgd8Ju9gJFYoADyaJCf1wmdphlZcnxlCs11-zcs4QjJqe7Mj_RQhAZ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGnRIGmRMbgujijkBzVpaJ6lfKPeHH7SH4SiENc5RZouXL6rCqHlKfPhuF5vTsEtEeWqFGdz5bTLmSBcaxgd8Ju9gJFYoADyaJCf1wmdphlZcnxlCs11-zcs4QjJqe7Mj_RQhAZ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEqBVyVFdejGkv2npoglKI-1lbpmYDojKMYQwQ5aN2rYewiCfYRMcnLrlClT7iQKP7XJyF3rq5pwP7ADQyfM2XqX7Xg7TGnxR5wOBX28ep40yH7hK3w7SRL9ODvWiFRTrmmr26L=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEqBVyVFdejGkv2npoglKI-1lbpmYDojKMYQwQ5aN2rYewiCfYRMcnLrlClT7iQKP7XJyF3rq5pwP7ADQyfM2XqX7Xg7TGnxR5wOBX28ep40yH7hK3w7SRL9ODvWiFRTrmmr26L=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEUk41VFCetbAAObPtatD_RJ6Rptf0pkrJIgc-fk7AYYVICPMiBY75yN9SMdu6BCCIYrAQX5BEgYlSrk-k5STO_ILKwfH2aLuzhMwdoIBJuOHOMs7VnN7Zb12e-JbkSp81c7VJjaxzwBQJt=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEUk41VFCetbAAObPtatD_RJ6Rptf0pkrJIgc-fk7AYYVICPMiBY75yN9SMdu6BCCIYrAQX5BEgYlSrk-k5STO_ILKwfH2aLuzhMwdoIBJuOHOMs7VnN7Zb12e-JbkSp81c7VJjaxzwBQJt=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAElV1mauTTqPxoglI1SVWZcq2WUsmN-EraCvH24XAdcV6wDRS4qJjGCjrrps6DBKBRLlJydNDjjodTtaj3p9yhMifobrl5jgiW5dclulmfdGcs0aj4dmXBr6O-8pvcV7ft9ejkDPeGM5lRP=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAElV1mauTTqPxoglI1SVWZcq2WUsmN-EraCvH24XAdcV6wDRS4qJjGCjrrps6DBKBRLlJydNDjjodTtaj3p9yhMifobrl5jgiW5dclulmfdGcs0aj4dmXBr6O-8pvcV7ft9ejkDPeGM5lRP=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAER-xx6WNP_zViujZWslmfwSCIXqlYK7lQMQfkWpu6pk2VtlrdievBagxuBiSMiCBkaU-L_QXEqL-Wa5Vu0taJeFMuoVn5Oa1K9YD-9VjVa0P1RFI_SCoCRp81n8WnxFncTHU7hJRsO9L_3=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAER-xx6WNP_zViujZWslmfwSCIXqlYK7lQMQfkWpu6pk2VtlrdievBagxuBiSMiCBkaU-L_QXEqL-Wa5Vu0taJeFMuoVn5Oa1K9YD-9VjVa0P1RFI_SCoCRp81n8WnxFncTHU7hJRsO9L_3=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHphV6VW5MpFl6W9vNebIr5AfuPAYc6F81GMOX2fZXAKzB5qMPuzjnCmfKlJvpWN2-dVV6OvNXnjVImgkenR2CyCHQQDMLez2__7HQWAVSWOgY10RjfiLttEtf-hPbo2xR80FRl7UYwRpwy=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHphV6VW5MpFl6W9vNebIr5AfuPAYc6F81GMOX2fZXAKzB5qMPuzjnCmfKlJvpWN2-dVV6OvNXnjVImgkenR2CyCHQQDMLez2__7HQWAVSWOgY10RjfiLttEtf-hPbo2xR80FRl7UYwRpwy=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEnLYnfssqXwZBzb8wChDXEvbWpFZKpEFfdLe9H-hXg9TJtPCWaa0WNHmRrVWwVbnYs066CLDL7TVS0MOUM9qtQ_zJzFXeKQ7fR1Fn-43gifLhPBXm9AStufIcr3KTXBxduXbDSVgpFTWrC=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEnLYnfssqXwZBzb8wChDXEvbWpFZKpEFfdLe9H-hXg9TJtPCWaa0WNHmRrVWwVbnYs066CLDL7TVS0MOUM9qtQ_zJzFXeKQ7fR1Fn-43gifLhPBXm9AStufIcr3KTXBxduXbDSVgpFTWrC=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGFL3fcXH3GYTBRfXM5InDM5dD1v0eJI3xfBzDTFchNlsieveHUbwNf98sKznX0t5RZesg3cdbn0lBS0nBd3JInKTS_TMrF01JOi3zVs6RR-PdgOeJaEXBErovTyqIbU7CdAKEeAw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGFL3fcXH3GYTBRfXM5InDM5dD1v0eJI3xfBzDTFchNlsieveHUbwNf98sKznX0t5RZesg3cdbn0lBS0nBd3JInKTS_TMrF01JOi3zVs6RR-PdgOeJaEXBErovTyqIbU7CdAKEeAw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHZ5pUsqGVGUeCkLDSMp_Cs8OIfo8j_OyTkUmDuT5nNhxUG3jS4OiegEYOtVHR5O8ZeikymMeWfVMPKQUf4gx6i2K8_28V9YuDzzTz4ry43cp4GROivThWAaao03WgpcLn6cI7zZw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHZ5pUsqGVGUeCkLDSMp_Cs8OIfo8j_OyTkUmDuT5nNhxUG3jS4OiegEYOtVHR5O8ZeikymMeWfVMPKQUf4gx6i2K8_28V9YuDzzTz4ry43cp4GROivThWAaao03WgpcLn6cI7zZw=s10000"
+        }
+      ],
+      "overall_rating": 4.7,
+      "reviews": 821,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 644
+        },
+        {
+          "stars": 4,
+          "count": 136
+        },
+        {
+          "stars": 3,
+          "count": 24
+        },
+        {
+          "stars": 2,
+          "count": 6
+        },
+        {
+          "stars": 1,
+          "count": 11
+        }
+      ],
+      "location_rating": 4.6,
+      "reviews_breakdown": [
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 66,
+          "positive": 59,
+          "negative": 4,
+          "neutral": 3,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 81,
+          "positive": 73,
+          "negative": 6,
+          "neutral": 2,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 74,
+          "positive": 68,
+          "negative": 2,
+          "neutral": 4,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 85,
+          "positive": 83,
+          "negative": 0,
+          "neutral": 2,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE"
+        },
+        {
+          "name": "Restaurant",
+          "description": "Restaurant",
+          "total_mentioned": 38,
+          "positive": 34,
+          "negative": 2,
+          "neutral": 2,
+          "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE"
+        },
+        {
+          "name": "Room",
+          "description": "Room amenities",
+          "total_mentioned": 37,
+          "positive": 35,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H&engine=google_hotels_reviews&hl=en&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Air conditioning",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIrtiCqZi_oqOGARoML2cvMTF4OXNqemIxEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Boutique Hotel Seven Days",
+      "description": "Plush hotel in an art nouveau building offering refined rooms & posh dining, plus a gym & a sauna.",
+      "link": "https://www.hotelsevendays.cz/en/",
+      "property_token": "ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.077073,
+        "longitude": 14.428923
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "146 US$",
+        "extracted_lowest": 146,
+        "before_taxes_fees": "126 US$",
+        "extracted_before_taxes_fees": 126
+      },
+      "total_rate": {
+        "lowest": "146 US$",
+        "extracted_lowest": 146,
+        "before_taxes_fees": "126 US$",
+        "extracted_before_taxes_fees": 126
+      },
+      "nearby_places": [
+        {
+          "name": "National Museum",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        },
+        {
+          "name": "Muzeum",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "28 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "42 min"
+            }
+          ]
+        },
+        {
+          "name": "Husinec restaurace",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEr02vA-SZVu4WD73io3d7-mG7PyTgvia7YTMPfWdZH0i4c5b6EGxSFqzJBw56J3czPZBfcMrFk4djr14L6EV2uaGjXFNuzNt7jNW21T3CnPG_YGI6N9gxYmM34AqJqZ_1aMxKf=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEr02vA-SZVu4WD73io3d7-mG7PyTgvia7YTMPfWdZH0i4c5b6EGxSFqzJBw56J3czPZBfcMrFk4djr14L6EV2uaGjXFNuzNt7jNW21T3CnPG_YGI6N9gxYmM34AqJqZ_1aMxKf=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF6l70Z5kfrryITcartqDaGOCfsYSRuUzSIHAp34ZGopb_DHtpYa-e_2soI28fzW9uHXNRjUhTQLarq4BjXPNGCQIkjW5esIRfaccExaref_4Ea47qNhnDyPj4WTrtDtB6MWiHh=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF6l70Z5kfrryITcartqDaGOCfsYSRuUzSIHAp34ZGopb_DHtpYa-e_2soI28fzW9uHXNRjUhTQLarq4BjXPNGCQIkjW5esIRfaccExaref_4Ea47qNhnDyPj4WTrtDtB6MWiHh=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFwLObdEE7LbvZRj1AcgnEMBEgwRNaixQ5MMVB0u1IXJVO-hRubQz3w7W7qDtZTRhdU3EvyJflSWGobVOHucNlv5z093EU_MdthWO5QPe3sHsO2UGQjzE2ZQqVT2eHziywM6hqTFg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFwLObdEE7LbvZRj1AcgnEMBEgwRNaixQ5MMVB0u1IXJVO-hRubQz3w7W7qDtZTRhdU3EvyJflSWGobVOHucNlv5z093EU_MdthWO5QPe3sHsO2UGQjzE2ZQqVT2eHziywM6hqTFg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFgImqj9KnsUX5wWUHM5QUAEGPWQ_MQqc68sdfixzN7a-IBZMn8Hhd4-YnAfuhbPcCsTCmA7irS2hbPCZSx0JFeWYngDQrGrRnJIF-PMi_3UBDe72dZg-QWxGwKWkHitfT7Ujxurg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFgImqj9KnsUX5wWUHM5QUAEGPWQ_MQqc68sdfixzN7a-IBZMn8Hhd4-YnAfuhbPcCsTCmA7irS2hbPCZSx0JFeWYngDQrGrRnJIF-PMi_3UBDe72dZg-QWxGwKWkHitfT7Ujxurg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFRvbgjggHELOGVQ2mk0FOJ6bMoZa-aPT7Kr6nLV4gBfudc1MeUXUuVyPCH9ZWv6FlfnOxeLWHPY5uFGKUX16VD9-O8qFBzQVWSy1EFl4MeJq4olVFKrtNPTW7HVqFNtSKhFOg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFRvbgjggHELOGVQ2mk0FOJ6bMoZa-aPT7Kr6nLV4gBfudc1MeUXUuVyPCH9ZWv6FlfnOxeLWHPY5uFGKUX16VD9-O8qFBzQVWSy1EFl4MeJq4olVFKrtNPTW7HVqFNtSKhFOg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAErzOSDfFU5-GZrFyQ_fy1jEMe_RwNap2HjYnQrWnftzj4LeJ_Oms9XaBtG4mrcv0slCsqE7W1N8kKREm5dZgGlcjDDD4N_Kj4QSaYPWl-ez0ar009VSgXgeGig43jBqve6WutK=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAErzOSDfFU5-GZrFyQ_fy1jEMe_RwNap2HjYnQrWnftzj4LeJ_Oms9XaBtG4mrcv0slCsqE7W1N8kKREm5dZgGlcjDDD4N_Kj4QSaYPWl-ez0ar009VSgXgeGig43jBqve6WutK=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEgOnP5cME6QhYGm5NdzVtkEF7Sv0p1dSg-fxxFGP92i6tfqt-z63pTFucAoLYM5oB9QCPYorQKBVCvgUlsBv6N78GaWw7vCew9o-6EcXOonVtUmdc69LhPZwu3bY2Vm5jdaATh=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEgOnP5cME6QhYGm5NdzVtkEF7Sv0p1dSg-fxxFGP92i6tfqt-z63pTFucAoLYM5oB9QCPYorQKBVCvgUlsBv6N78GaWw7vCew9o-6EcXOonVtUmdc69LhPZwu3bY2Vm5jdaATh=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHbXqWpzYCsstHaHFhz7-swFKJINWRPZxbx9um8kzJw-zt0LKwsT0FhEOX-gXGM4xin-bjlwcmynqh5oPo7nU4ljrikySsVRp9GZHFRp978xl846ae2h8UdBDHkQ61m3axF8mo=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHbXqWpzYCsstHaHFhz7-swFKJINWRPZxbx9um8kzJw-zt0LKwsT0FhEOX-gXGM4xin-bjlwcmynqh5oPo7nU4ljrikySsVRp9GZHFRp978xl846ae2h8UdBDHkQ61m3axF8mo=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFG4QzLLUkYGtVthP0LYuaOx8fnKmxhMjMGJiRj30CWosn0VA29q6_0z9V4i_Mk2Mv9EjEqzOwMsy-K4rM2IijoP5BQLdUUcK10CejIt83Yga1AdcVI25o9K_aTE-pJ0qRBbdQ_=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFG4QzLLUkYGtVthP0LYuaOx8fnKmxhMjMGJiRj30CWosn0VA29q6_0z9V4i_Mk2Mv9EjEqzOwMsy-K4rM2IijoP5BQLdUUcK10CejIt83Yga1AdcVI25o9K_aTE-pJ0qRBbdQ_=s10000"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 869,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 624
+        },
+        {
+          "stars": 4,
+          "count": 189
+        },
+        {
+          "stars": 3,
+          "count": 32
+        },
+        {
+          "stars": 2,
+          "count": 10
+        },
+        {
+          "stars": 1,
+          "count": 14
+        }
+      ],
+      "location_rating": 4.7,
+      "reviews_breakdown": [
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 74,
+          "positive": 63,
+          "negative": 6,
+          "neutral": 5,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 73,
+          "positive": 65,
+          "negative": 5,
+          "neutral": 3,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 85,
+          "positive": 81,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ"
+        },
+        {
+          "name": "Wellness",
+          "description": "Wellness",
+          "total_mentioned": 12,
+          "positive": 10,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "sp9xBHica1yRnFiSmp5fVDl5RXhqTk5eanExI5wFAM_4DQY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=sp9xBHica1yRnFiSmp5fVDl5RXhqTk5eanExI5wFAM_4DQY&engine=google_hotels_reviews&hl=en&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 70,
+          "positive": 62,
+          "negative": 1,
+          "neutral": 7,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ"
+        },
+        {
+          "name": "Hot Tub",
+          "description": "Hot tub",
+          "total_mentioned": 6,
+          "positive": 6,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "r5xUOXica1yRnFiSmp5fVDl5uUd-iUJJaRIDmBFSmgQAsMkLdQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=r5xUOXica1yRnFiSmp5fVDl5uUd-iUJJaRIDmBFSmgQAsMkLdQ&engine=google_hotels_reviews&hl=en&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Airport shuttle",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI1rKUiYK76en-ARoLL2cvMXZsazA4ZzYQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "INNSiDE by Meliá Prague Old Town",
+      "description": "Contemporary quarters in a polished hotel with a refined restaurant/bar, plus free breakfast.",
+      "link": "https://www.melia.com/en/hotels/czech-republic/prague/innside-prague-old-town?utm_campaign=google&utm_content=6660&utm_medium=organic&utm_source=directories",
+      "property_token": "ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.09156300000001,
+        "longitude": 14.431032
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "170 US$",
+        "extracted_lowest": 170,
+        "before_taxes_fees": "147 US$",
+        "extracted_before_taxes_fees": 147
+      },
+      "total_rate": {
+        "lowest": "170 US$",
+        "extracted_lowest": 170,
+        "before_taxes_fees": "147 US$",
+        "extracted_before_taxes_fees": 147
+      },
+      "nearby_places": [
+        {
+          "name": "The Powder Tower",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Petrské náměstí",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "27 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "48 min"
+            }
+          ]
+        },
+        {
+          "name": "Next Door by Imperial",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEN1I9bAxZ3w98-Hd0ymoxsfsb31J_TcTW6BG5oFdDefpas_pnsPPhlfbVuoP7UR0U8BMe4MofBDqJYC9zDA2XLQNTkVme2JpjXFUusuuDTG6NBjpjfbCk2E1_R_J36aOHI2FnVKmoBG3bG=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEN1I9bAxZ3w98-Hd0ymoxsfsb31J_TcTW6BG5oFdDefpas_pnsPPhlfbVuoP7UR0U8BMe4MofBDqJYC9zDA2XLQNTkVme2JpjXFUusuuDTG6NBjpjfbCk2E1_R_J36aOHI2FnVKmoBG3bG=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEy7x-kq4ViYlGiFYPwLf9-mFeQHSrv3MRzAcZccKz4x4XOxrSMHD9LM1Kko3Ic4EPmYIpGK6_ukunPpLHcUyp1f4hTRVCBX3By1644stliUS7q8IIO6CZ10V1ZBssjClPcRhXqQzhPh8Eu=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEy7x-kq4ViYlGiFYPwLf9-mFeQHSrv3MRzAcZccKz4x4XOxrSMHD9LM1Kko3Ic4EPmYIpGK6_ukunPpLHcUyp1f4hTRVCBX3By1644stliUS7q8IIO6CZ10V1ZBssjClPcRhXqQzhPh8Eu=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/EQeH9sogzZnSxkEJO3hLcRStAm8H7uPyw3kisWI4jY5AUekUis1aT5YjMBOTeXy-pe7tiHTthcqS9QuOU5IzkLn4C6cjf9ee4LLWZ0H0uTX8uIp--w6BWqrQr420DNjCZdLjONeA0eD1ZVWpy3FKoRPbux-Y5DQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/19/196893/196893a_hb_a_937.jpg?20250110155043?20250624074713"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFE2izDExAed7fxM8Jmi9s17TapADLIUidWGD2hWuHnU1FYFYUIGEQgYdJQKUdx3TuqHL1tSFshFyBbaW8d86Wl-ZPte3bJbOv1dL5dpLxfW0pHS89AcpQZ_PbyDh2Uz7vi2D0dibbI99Sb=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFE2izDExAed7fxM8Jmi9s17TapADLIUidWGD2hWuHnU1FYFYUIGEQgYdJQKUdx3TuqHL1tSFshFyBbaW8d86Wl-ZPte3bJbOv1dL5dpLxfW0pHS89AcpQZ_PbyDh2Uz7vi2D0dibbI99Sb=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/QwzTtRqow3jPIaqfVUMZTPKZBvlJ_lE0XxQf-TPIzisbnlVxQRtwbkkZ-8lY5oH4K5ywS-OgO3mBdxJjnc8u6WL3mwG-YKE4vdTFPzn-31kAzSS8qeYmuP20Vhu2cI3IofycQXFruGG5Ce3aJB4IPyvjgT6f1Jc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAGmEsgcFAJsLFKtlrGkwYfcANmCjl-s"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH4bfG_tCophb0PnsmyweOuCIglWNDSahSQDi1wM9ehn5wUuIymqnthKBOpUDcc1BOSGtZ8If0g_Kzx0oa9-_Y0MnhgNMo1_74x8vGh2KtJgUBr7Od7PNCN3c_wtt9pZ4s_HsHrcEUoSYwx=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH4bfG_tCophb0PnsmyweOuCIglWNDSahSQDi1wM9ehn5wUuIymqnthKBOpUDcc1BOSGtZ8If0g_Kzx0oa9-_Y0MnhgNMo1_74x8vGh2KtJgUBr7Od7PNCN3c_wtt9pZ4s_HsHrcEUoSYwx=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/r6b3kqf5LlH1NfzFNzBF7UL6zqldjLxSkaKNhgtqzeRFFdmll-DHCjRZ47_tlohPokR2WiRHlgx3Am2RBCrw5p3vpxuL6L33Xg71a1ZwnAdVAt8LtQ0jvcW6xfmjBQ7SHF3zZWiOigshL4GUqwRfDRR7MnbiU_0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/19/196893/196893a_hb_ro_164.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/dn5sWg7ofk7RrhP2LZQQMtohZ2bs9YxFznV0JFEMBdX1W_etzhaElH-PHsfW-buYdvhE2zo1gXrCBju9dUP5AqgFh4H4s33We6g1gBRqn3iUQVk2K7vJV5RUAQNYT9qB8uXlhk5ScS1L3eCQ0oxOSgJKXdOLOQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/19/196893/196893a_hb_ro_100.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/UwdSxg09c7vQf6HlBhe0CwOt3u9DfjrRsnzTsbkSlEz09TGMoNVjvDBNv_PFO847b2Kf6Z2zfmh942CEs06a6u8wZDjPI6dxFUTJ-s9NJSg_BN_4Kj4-lBiy6rDB7Rb55wKADhknleoOn0sYtmMtGDdOzxmBUtU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://www.iceportal.com/data/2813-121342-f90911985_XXLejpg/Czechia/Prague/INNSiDE-Prague-Old-Town/Photo/INNSiDE-Prague-Old-Town-Prague-Undefined-InnsidePragueOldTown-Home-Restaurant-Dinner-amp-Cocktails.jpg"
+        }
+      ],
+      "overall_rating": 4.7,
+      "reviews": 1602,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 1225
+        },
+        {
+          "stars": 4,
+          "count": 300
+        },
+        {
+          "stars": 3,
+          "count": 51
+        },
+        {
+          "stars": 2,
+          "count": 13
+        },
+        {
+          "stars": 1,
+          "count": 13
+        }
+      ],
+      "location_rating": 4.9,
+      "reviews_breakdown": [
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 143,
+          "positive": 128,
+          "negative": 10,
+          "neutral": 5,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 148,
+          "positive": 137,
+          "negative": 9,
+          "neutral": 2,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 161,
+          "positive": 145,
+          "negative": 3,
+          "neutral": 13,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 187,
+          "positive": 172,
+          "negative": 9,
+          "neutral": 6,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ"
+        },
+        {
+          "name": "Restaurant",
+          "description": "Restaurant",
+          "total_mentioned": 76,
+          "positive": 65,
+          "negative": 8,
+          "neutral": 3,
+          "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ"
+        },
+        {
+          "name": "Atmosphere",
+          "description": "Atmosphere",
+          "total_mentioned": 69,
+          "positive": 66,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA&engine=google_hotels_reviews&hl=en&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Air conditioning",
+        "Pet-friendly",
+        "Fitness center",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgIkbftkZeBxfRiGgwvZy8xMXhnNHlnOGgQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Grand Hotel Prague Towers",
+      "link": "https://hoteltowers.cz/",
+      "property_token": "ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0629901,
+        "longitude": 14.431639699999998
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "205 US$",
+        "extracted_lowest": 205,
+        "before_taxes_fees": "183 US$",
+        "extracted_before_taxes_fees": 183
+      },
+      "total_rate": {
+        "lowest": "205 US$",
+        "extracted_lowest": 205,
+        "before_taxes_fees": "183 US$",
+        "extracted_before_taxes_fees": 183
+      },
+      "nearby_places": [
+        {
+          "name": "Dancing House",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "9 min"
+            }
+          ]
+        },
+        {
+          "name": "Vyšehrad",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "33 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "47 min"
+            }
+          ]
+        },
+        {
+          "name": "Restaurant Kandelábr",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "8 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHqAi-DrplcpxmF0CyAtdrROISVHAU6j30K2ojIcpbQnpAR-9WOsF1svKHvKV47QVDNHcB7msj9WyO6u5wNoGiXjJtlmC3hHOoQTGpJmjBJ0tdA8Z2fcTLboD_vB7DZuC3Id5T7oeLtl4Q0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHqAi-DrplcpxmF0CyAtdrROISVHAU6j30K2ojIcpbQnpAR-9WOsF1svKHvKV47QVDNHcB7msj9WyO6u5wNoGiXjJtlmC3hHOoQTGpJmjBJ0tdA8Z2fcTLboD_vB7DZuC3Id5T7oeLtl4Q0=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFIaWVkT1dFZdytn9KEEYQ_J-G21qfEyzpLWPf-Y5X0wZF_hO3oPZPJNB4y0I1bPFjGPRe89ZZRErb-oVh_ibXP7sc8jtlbMP7vzIX9CJXO-YDil2dDYp76ywWDBMPjH3KfulG9z0PiyZhR=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFIaWVkT1dFZdytn9KEEYQ_J-G21qfEyzpLWPf-Y5X0wZF_hO3oPZPJNB4y0I1bPFjGPRe89ZZRErb-oVh_ibXP7sc8jtlbMP7vzIX9CJXO-YDil2dDYp76ywWDBMPjH3KfulG9z0PiyZhR=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGYKgwnqNJvxZHG8VXb-HGeECWS4fr6n9SL4dtWwD_UpOrOqPAxlb9fQ44jURTkVNSNpGebb1vb3JrEbBAE3TZ9yOMu6V7di54lu6jQtKvHvl2wKAdb3kVYwfljBosiXRoQUSy4LixHW8fz=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGYKgwnqNJvxZHG8VXb-HGeECWS4fr6n9SL4dtWwD_UpOrOqPAxlb9fQ44jURTkVNSNpGebb1vb3JrEbBAE3TZ9yOMu6V7di54lu6jQtKvHvl2wKAdb3kVYwfljBosiXRoQUSy4LixHW8fz=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEFf3r_56YPg4TqyjA108VTDPnu-x5pe1in_uFW0EE-c_58kNT4F-hz4_XYdy2PRdGCnWCNh0C4RZDY9OgyoRZbrYBPrXHEfvm_1NyhsKv7xf4fOPQkbEUEYHRnKeGyQug3JRZ_59AkuILX=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEFf3r_56YPg4TqyjA108VTDPnu-x5pe1in_uFW0EE-c_58kNT4F-hz4_XYdy2PRdGCnWCNh0C4RZDY9OgyoRZbrYBPrXHEfvm_1NyhsKv7xf4fOPQkbEUEYHRnKeGyQug3JRZ_59AkuILX=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/cDjO8mldV8jyq0UxtrbO7ACRs8c4ILuf_vjQkde1mnoR5kc2N2yIJIsLlHYgtesdfYDe1mCtQnW1UKUtWFfI8f-z77chYmOJI2bqFx5hN8Q8-MWwDxOBJKPvnnATAXRkxHSmPEArzRtQdSKU1Z6nLzoF_t6CT0o=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/5/0/193/500/101/Indoor_Pool_S.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFIsH_UBuD9adT0bDUqbBISxuDeEMScbYYe1aW-4-_XWJV7PHsXETwRr1TtV__Kpjr1BMblc_bEb8KTS6Pv_XSb2_I_wz1rLGHlRXtprEaoO7cR2DO0XF6plC-GkcA-sOLAuo110NWEQopy=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFIsH_UBuD9adT0bDUqbBISxuDeEMScbYYe1aW-4-_XWJV7PHsXETwRr1TtV__Kpjr1BMblc_bEb8KTS6Pv_XSb2_I_wz1rLGHlRXtprEaoO7cR2DO0XF6plC-GkcA-sOLAuo110NWEQopy=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFo0n8_6P0sQ7hx8M0hOVIndSY7FHsiyvjxDxY515Lyn1rRgn7C133sItBbqywVYY5i0dCaCcDfGQdKuVeyA0DTuOrc-U0hI9skuPaxJuL_CkjlqOMb8mnatGvG-h2J9_1S0CHpo0V-Xpc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFo0n8_6P0sQ7hx8M0hOVIndSY7FHsiyvjxDxY515Lyn1rRgn7C133sItBbqywVYY5i0dCaCcDfGQdKuVeyA0DTuOrc-U0hI9skuPaxJuL_CkjlqOMb8mnatGvG-h2J9_1S0CHpo0V-Xpc=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHcn2zioAr9pyflW3YzsuD75ZQIPZtCD4cn2REH3mlfGGf6umuUkCibvd9wCOeMGmIAVE1nZwfv9PZUb7b3A9gwKlJP7q4KKbW893xYGJbt8ZaOtVRKlsbn8cJjGlb-realGk4PBeT6y8S3=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHcn2zioAr9pyflW3YzsuD75ZQIPZtCD4cn2REH3mlfGGf6umuUkCibvd9wCOeMGmIAVE1nZwfv9PZUb7b3A9gwKlJP7q4KKbW893xYGJbt8ZaOtVRKlsbn8cJjGlb-realGk4PBeT6y8S3=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFx-3VPp1O88L3XH0i3RR-MuAo6M4c_228OP5nZaLAyfthd163hpUsd5sA2OFNW6l5gr3siIcgP3CrWLU_zttNJUr7fJnLJi9MeNeZr6E5SPO-h75AmbTq8E-lQR9NqxZN_Jzkj2wczUxM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFx-3VPp1O88L3XH0i3RR-MuAo6M4c_228OP5nZaLAyfthd163hpUsd5sA2OFNW6l5gr3siIcgP3CrWLU_zttNJUr7fJnLJi9MeNeZr6E5SPO-h75AmbTq8E-lQR9NqxZN_Jzkj2wczUxM=s10000"
+        }
+      ],
+      "overall_rating": 4.4,
+      "reviews": 2179,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 1465
+        },
+        {
+          "stars": 4,
+          "count": 421
+        },
+        {
+          "stars": 3,
+          "count": 142
+        },
+        {
+          "stars": 2,
+          "count": 56
+        },
+        {
+          "stars": 1,
+          "count": 95
+        }
+      ],
+      "location_rating": 3.4,
+      "reviews_breakdown": [
+        {
+          "name": "Fitness",
+          "description": "Fitness",
+          "total_mentioned": 64,
+          "positive": 37,
+          "negative": 23,
+          "neutral": 4,
+          "category_token": "_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ&engine=google_hotels_reviews&hl=en&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE"
+        },
+        {
+          "name": "Wellness",
+          "description": "Wellness",
+          "total_mentioned": 65,
+          "positive": 46,
+          "negative": 12,
+          "neutral": 7,
+          "category_token": "sp9xBHica1yRnFiSmp5fVDl5RXhqTk5eanExI5wFAM_4DQY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=sp9xBHica1yRnFiSmp5fVDl5RXhqTk5eanExI5wFAM_4DQY&engine=google_hotels_reviews&hl=en&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE"
+        },
+        {
+          "name": "Spa",
+          "description": "Spa",
+          "total_mentioned": 55,
+          "positive": 44,
+          "negative": 6,
+          "neutral": 5,
+          "category_token": "xb4k5nica1yRnFiSmp5fVDl5cXBBIiOIAABfNAiq",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=xb4k5nica1yRnFiSmp5fVDl5cXBBIiOIAABfNAiq&engine=google_hotels_reviews&hl=en&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE"
+        },
+        {
+          "name": "Pool",
+          "description": "Pool",
+          "total_mentioned": 35,
+          "positive": 27,
+          "negative": 7,
+          "neutral": 1,
+          "category_token": "ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA&engine=google_hotels_reviews&hl=en&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 169,
+          "positive": 126,
+          "negative": 34,
+          "neutral": 9,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 107,
+          "positive": 91,
+          "negative": 10,
+          "neutral": 6,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Pet-friendly",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Kitchen in some rooms",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIrPeuj9uU8-EgGg0vZy8xMWx0anZjbl95EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "HONEST Apartments",
+      "description": "Straightforward apartment hotel offering informal units, as well as parking & Wi-Fi.",
+      "link": "https://www.honestsmichov.cz/",
+      "property_token": "ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0643233,
+        "longitude": 14.410263100000002
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "10:00 AM",
+      "rate_per_night": {
+        "lowest": "140 US$",
+        "extracted_lowest": 140,
+        "before_taxes_fees": "125 US$",
+        "extracted_before_taxes_fees": 125
+      },
+      "total_rate": {
+        "lowest": "140 US$",
+        "extracted_lowest": 140,
+        "before_taxes_fees": "125 US$",
+        "extracted_before_taxes_fees": 125
+      },
+      "nearby_places": [
+        {
+          "name": "Charles Bridge",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Plzeňka",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "26 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "59 min"
+            }
+          ]
+        },
+        {
+          "name": "Eaternia Vegan",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHSOk8dYFFFd-aCQCVaxzwm3XCnss2viwdGJWjYbfSwcjL1LLX1yXM-Tz14wb3WIWJgh4BMq4qgbuYRbN3QMxeh-ts7rmjNdmwoSo1V-hHlTpquX0lPNpb6aW7S-OTW6--uxE_Z=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHSOk8dYFFFd-aCQCVaxzwm3XCnss2viwdGJWjYbfSwcjL1LLX1yXM-Tz14wb3WIWJgh4BMq4qgbuYRbN3QMxeh-ts7rmjNdmwoSo1V-hHlTpquX0lPNpb6aW7S-OTW6--uxE_Z=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEN-nImKgEiWxDFYTxAj3PCUpVCa0sADaC2wLFRNb2zftaX35KL81m1Ih5t8-16maFWOnN8Zt5PhpNA44pFGEnQ55KvTt6L535DGsxUCUFXC91Qx8rVkvSWvBF84i1IEYcOBEfb1Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEN-nImKgEiWxDFYTxAj3PCUpVCa0sADaC2wLFRNb2zftaX35KL81m1Ih5t8-16maFWOnN8Zt5PhpNA44pFGEnQ55KvTt6L535DGsxUCUFXC91Qx8rVkvSWvBF84i1IEYcOBEfb1Q=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF-K8q1NGkg7eqrsaGx8aD0TbYayNk9An_e1jK5z9Di0PqnJGwqWvGTbvuhp3xE5K1fsLYVv0Kpv7HoWwcrW1-OIjhCfNZMkvk8x7oZTNsPe3SfMtGX2S7cyaIMm04tSQwxYTVi=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF-K8q1NGkg7eqrsaGx8aD0TbYayNk9An_e1jK5z9Di0PqnJGwqWvGTbvuhp3xE5K1fsLYVv0Kpv7HoWwcrW1-OIjhCfNZMkvk8x7oZTNsPe3SfMtGX2S7cyaIMm04tSQwxYTVi=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGakTcECRv7Q9pazk_DPkeOKkP_0YjrLrilxrBeT0CvEMNuASMSLh4aSTZaB2jG6vmN7Ux0lshIsvg5ry5xeFQrXOBWehnw4watLsmrITJrquWWaa2B_KUxMSJ6x4qw2ak27HTC=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGakTcECRv7Q9pazk_DPkeOKkP_0YjrLrilxrBeT0CvEMNuASMSLh4aSTZaB2jG6vmN7Ux0lshIsvg5ry5xeFQrXOBWehnw4watLsmrITJrquWWaa2B_KUxMSJ6x4qw2ak27HTC=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGnJJt9wcN4jUfY5Eg4jWfCiFFfzxFhC-sYIdMAOaOV1-jV7wkiJVe62dPRBIHcpcYJUGlJ4lvg3VTfEDeqvE8j18ephWXXoy-wRiHmmXnQ86LTkw7jIraoSsveSXe8mnvFEFJM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGnJJt9wcN4jUfY5Eg4jWfCiFFfzxFhC-sYIdMAOaOV1-jV7wkiJVe62dPRBIHcpcYJUGlJ4lvg3VTfEDeqvE8j18ephWXXoy-wRiHmmXnQ86LTkw7jIraoSsveSXe8mnvFEFJM=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFYBM9Anh9axI03dcjz0dTQcWJQh8ihT64uMkc5YKqF4YHhJM6arYCb_mPGdpGwPr6sC9HFSxehB5nxDqjw7ICv0OPytGDuiAm7EpbSfXUYudLyuWUrBN095HquNU_xtAIN3ZMFTQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFYBM9Anh9axI03dcjz0dTQcWJQh8ihT64uMkc5YKqF4YHhJM6arYCb_mPGdpGwPr6sC9HFSxehB5nxDqjw7ICv0OPytGDuiAm7EpbSfXUYudLyuWUrBN095HquNU_xtAIN3ZMFTQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF_JqRgTGBsgoOWa8WLu3LJ6xusBF6djQhnTJ8J9yvq02m-ar3JiHrVfUqeq3YfR1wnMiHtoRSGrFnb7yRQO-bGoWjGVWCsNMubCPGDYTMb1BNVeA11dd9ToXjTWOPyU4AzouRx=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF_JqRgTGBsgoOWa8WLu3LJ6xusBF6djQhnTJ8J9yvq02m-ar3JiHrVfUqeq3YfR1wnMiHtoRSGrFnb7yRQO-bGoWjGVWCsNMubCPGDYTMb1BNVeA11dd9ToXjTWOPyU4AzouRx=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFtTvElHqwonjNhPJOsS7lfTn7l8pHGMbA5Dgssqvjlu_JAZZ2d6iKZTuAYUhXZUrFXKjRl5n4E_i1igJGHvbU2gHEc2kTR3hgQbwjmYmDdHWmlrer88vQ6OMfpgIi-gUF0uUjt=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFtTvElHqwonjNhPJOsS7lfTn7l8pHGMbA5Dgssqvjlu_JAZZ2d6iKZTuAYUhXZUrFXKjRl5n4E_i1igJGHvbU2gHEc2kTR3hgQbwjmYmDdHWmlrer88vQ6OMfpgIi-gUF0uUjt=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFhFG8bgc3Y38mJOfX6qqLl08-azOpfScVpfo6_Kr7sCHz8cR-ZP7eLpvOakkmFyVUGhdvoXW1Qu-u71ulqYzfnCWr4xK-OmoWC_Xjv_CC-xZnT9uhQiFj8QrwIaXfk5DipBA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFhFG8bgc3Y38mJOfX6qqLl08-azOpfScVpfo6_Kr7sCHz8cR-ZP7eLpvOakkmFyVUGhdvoXW1Qu-u71ulqYzfnCWr4xK-OmoWC_Xjv_CC-xZnT9uhQiFj8QrwIaXfk5DipBA=s10000"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 288,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 215
+        },
+        {
+          "stars": 4,
+          "count": 49
+        },
+        {
+          "stars": 3,
+          "count": 14
+        },
+        {
+          "stars": 2,
+          "count": 4
+        },
+        {
+          "stars": 1,
+          "count": 6
+        }
+      ],
+      "location_rating": 3.5,
+      "reviews_breakdown": [
+        {
+          "name": "Kitchen",
+          "description": "Kitchen",
+          "total_mentioned": 7,
+          "positive": 7,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "0AYmPXica1yRnFiSmp5fVDl5uXdmSXJGah4DjAEAtGML9Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=0AYmPXica1yRnFiSmp5fVDl5uXdmSXJGah4DjAEAtGML9Q&engine=google_hotels_reviews&hl=en&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 20,
+          "positive": 17,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 19,
+          "positive": 16,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 20,
+          "positive": 17,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB"
+        },
+        {
+          "name": "Bathroom",
+          "description": "Bathroom and toiletries",
+          "total_mentioned": 8,
+          "positive": 5,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp&engine=google_hotels_reviews&hl=en&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB"
+        },
+        {
+          "name": "Sleep",
+          "description": "Sleep",
+          "total_mentioned": 10,
+          "positive": 6,
+          "negative": 2,
+          "neutral": 2,
+          "category_token": "9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc&engine=google_hotels_reviews&hl=en&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB"
+        }
+      ],
+      "amenities": [
+        "Free Wi-Fi",
+        "Airport shuttle",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI5q-qmtOyh7uuARoNL2cvMTFoN2ZtOWpndBAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Radisson Blu Hotel, Prague",
+      "description": "Refined rooms & suites in a neoclassical hotel with a stylish restaurant, a bar & a fitness center.",
+      "link": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-prague?cid=a:se+b:gmb+c:emea+i:local+e:rdb+d:cese+h:CZPRG2",
+      "property_token": "ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.077329,
+        "longitude": 14.4223955
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "270 US$",
+        "extracted_lowest": 270,
+        "before_taxes_fees": "237 US$",
+        "extracted_before_taxes_fees": 237
+      },
+      "total_rate": {
+        "lowest": "270 US$",
+        "extracted_lowest": 270,
+        "before_taxes_fees": "237 US$",
+        "extracted_before_taxes_fees": 237
+      },
+      "nearby_places": [
+        {
+          "name": "Wenceslas Square",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Novoměstská radnice",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "27 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "44 min"
+            }
+          ]
+        },
+        {
+          "name": "Pivovarská restaurace Sladovna",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG9_5VkbaVMQ2MmakGEpxr-kxUi99XuIL644c47GiJ4GyxHH8RZnrDkr0HyXBJf6qK0RWC97IwxMKHt9eHy5tPFXd7VuS0Xz1n3gP5_Abqx2eqa9IVnjoKJVf6fmTF0SI63hj8xwg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG9_5VkbaVMQ2MmakGEpxr-kxUi99XuIL644c47GiJ4GyxHH8RZnrDkr0HyXBJf6qK0RWC97IwxMKHt9eHy5tPFXd7VuS0Xz1n3gP5_Abqx2eqa9IVnjoKJVf6fmTF0SI63hj8xwg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFC7T5hs_Z9yvoaANgBOeoYrqbKaNzhJfSSUPB7-LgsGw4mhv67rEf2fHoraxPg6a1yhd3RxqdkjFR0HIozX9isKVnrtc5Wq86hBwndNk0sFsHhGuIxup8D_l2Vj_LPb1l3Qwc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFC7T5hs_Z9yvoaANgBOeoYrqbKaNzhJfSSUPB7-LgsGw4mhv67rEf2fHoraxPg6a1yhd3RxqdkjFR0HIozX9isKVnrtc5Wq86hBwndNk0sFsHhGuIxup8D_l2Vj_LPb1l3Qwc=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGeUllN-5dBQGCnoctdKtfabBcsiDf2Nmbg05T0OJPsyCB0ZA0ZmcaGLhHZ3Lgb65wKhbjk6LjiMbN78FVI2gOhLOO2y7iDi-16WeoXk8OtEQxu0rRTqPCMWm5h9_537XprkMX_=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGeUllN-5dBQGCnoctdKtfabBcsiDf2Nmbg05T0OJPsyCB0ZA0ZmcaGLhHZ3Lgb65wKhbjk6LjiMbN78FVI2gOhLOO2y7iDi-16WeoXk8OtEQxu0rRTqPCMWm5h9_537XprkMX_=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGJRybDoOVccXL57C9vN95zjNjUfdRrWtBtSimtqDIu3KJgri4m4Ou2ZLX3hKpamCOhY5lBL-bxgN42IkOc7c69lBD2K3C8xm0XJg5YlbrZjANdMJklDDIqoa4K7gWbzkIDUHI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGJRybDoOVccXL57C9vN95zjNjUfdRrWtBtSimtqDIu3KJgri4m4Ou2ZLX3hKpamCOhY5lBL-bxgN42IkOc7c69lBD2K3C8xm0XJg5YlbrZjANdMJklDDIqoa4K7gWbzkIDUHI=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGhyIZbvW9ZkiZBAxzDDh8EEhfvYdDBkKWxbk8QV8ctFrq8nuP7gcDadn6Tpv_av-mlLnCgNvQiAY5Blp4216hV7ihM7RI9-Nt5ufiOjmBH-Y3yhxmyKH3G2M6D1Z617-Edpx4IL26F-8fr=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGhyIZbvW9ZkiZBAxzDDh8EEhfvYdDBkKWxbk8QV8ctFrq8nuP7gcDadn6Tpv_av-mlLnCgNvQiAY5Blp4216hV7ihM7RI9-Nt5ufiOjmBH-Y3yhxmyKH3G2M6D1Z617-Edpx4IL26F-8fr=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHM_ajUPYDcPj0aDrM0VVhmuRfPZqQbexpou9uWXUSc23px0X0h5D2CDDIqHwr7xIThTnI4FMVNf4IYqUfB4pEsJHf0N8ABoXsEG-QF3wNa5Wa0zEoyY71Ca7LHDsYfRzPkO6QBej7eIULk=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHM_ajUPYDcPj0aDrM0VVhmuRfPZqQbexpou9uWXUSc23px0X0h5D2CDDIqHwr7xIThTnI4FMVNf4IYqUfB4pEsJHf0N8ABoXsEG-QF3wNa5Wa0zEoyY71Ca7LHDsYfRzPkO6QBej7eIULk=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHyaLz6H69ZCvLj0mjOf9VFqNKXV1tNeVIw_jL1kPiSkb_8yn_Fn-8b2dklOQ565sP9ZDLpj6_1ZMX7AFwGIfWTCzfTAVGQWc_JvHXcX76W8XuXFhL80rIaElVjIogNv40V0bSk7QSxoxaO=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHyaLz6H69ZCvLj0mjOf9VFqNKXV1tNeVIw_jL1kPiSkb_8yn_Fn-8b2dklOQ565sP9ZDLpj6_1ZMX7AFwGIfWTCzfTAVGQWc_JvHXcX76W8XuXFhL80rIaElVjIogNv40V0bSk7QSxoxaO=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFKAfjXhuqLh32OGX2t07hlPOGP89L7wsR_x-8X5StiPs0RF2wy4um7dohbxVVAspe14VZu909t7wO-N3T7to7aoOHFrRO4NL8ESEeIFwbIhAeYinxK-R7zurBjmDN848PG98k=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFKAfjXhuqLh32OGX2t07hlPOGP89L7wsR_x-8X5StiPs0RF2wy4um7dohbxVVAspe14VZu909t7wO-N3T7to7aoOHFrRO4NL8ESEeIFwbIhAeYinxK-R7zurBjmDN848PG98k=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHvY8r0yURbhBXHqPzjlkYYB9fQ-4eBGZAhZ0Ptlr_ts6gCb8wXM7skMfNzX0fW1nhUvVj4FkWVSwiFMeTvBbN7vuQGxIGQS8hjbSuyQ5dVTB9C-XlUbxOsi01Idi2kF2KHEJALJPuyPWre=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHvY8r0yURbhBXHqPzjlkYYB9fQ-4eBGZAhZ0Ptlr_ts6gCb8wXM7skMfNzX0fW1nhUvVj4FkWVSwiFMeTvBbN7vuQGxIGQS8hjbSuyQ5dVTB9C-XlUbxOsi01Idi2kF2KHEJALJPuyPWre=s10000"
+        }
+      ],
+      "overall_rating": 4.4,
+      "reviews": 1763,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 1113
+        },
+        {
+          "stars": 4,
+          "count": 425
+        },
+        {
+          "stars": 3,
+          "count": 117
+        },
+        {
+          "stars": 2,
+          "count": 44
+        },
+        {
+          "stars": 1,
+          "count": 64
+        }
+      ],
+      "location_rating": 4.7,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 230,
+          "positive": 187,
+          "negative": 40,
+          "neutral": 3,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 116,
+          "positive": 94,
+          "negative": 16,
+          "neutral": 6,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 227,
+          "positive": 179,
+          "negative": 35,
+          "neutral": 13,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 166,
+          "positive": 144,
+          "negative": 3,
+          "neutral": 19,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ"
+        },
+        {
+          "name": "Bar",
+          "description": "Bar or lounge",
+          "total_mentioned": 39,
+          "positive": 30,
+          "negative": 8,
+          "neutral": 1,
+          "category_token": "qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE&engine=google_hotels_reviews&hl=en&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ"
+        },
+        {
+          "name": "Business",
+          "description": "Business",
+          "total_mentioned": 16,
+          "positive": 13,
+          "negative": 1,
+          "neutral": 2,
+          "category_token": "8pRO1nica1yRnFiSmp5fVDl5hVNpcWZeanExI5wFAM-0DQQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=8pRO1nica1yRnFiSmp5fVDl5hVNpcWZeanExI5wFAM-0DQQ&engine=google_hotels_reviews&hl=en&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Air conditioning",
+        "Pet-friendly",
+        "Fitness center",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgIvaq2zLfZ4cTEARoLL2cvMXRoeHpqMHEQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Hotel Paris Prague",
+      "description": "Elegant lodging with an upscale restaurant & a full-service spa, plus some rooms with city views.",
+      "link": "https://www.hotel-paris.cz/?utm_source=google&utm_medium=organic&utm_campaign=Knowledge_Graph",
+      "property_token": "ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.08815,
+        "longitude": 14.427494099999999
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "251 US$",
+        "extracted_lowest": 251,
+        "before_taxes_fees": "225 US$",
+        "extracted_before_taxes_fees": 225
+      },
+      "total_rate": {
+        "lowest": "251 US$",
+        "extracted_lowest": 251,
+        "before_taxes_fees": "225 US$",
+        "extracted_before_taxes_fees": 225
+      },
+      "nearby_places": [
+        {
+          "name": "The Powder Tower",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        },
+        {
+          "name": "Náměstí Republiky",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "33 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "45 min"
+            }
+          ]
+        },
+        {
+          "name": "Beer Restaurant U Černého Medvěda (At the Black Bear)",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH8YZlu_GSwFIEGuInFYDbZ2vm0SpK7A_ZCxxkgnDkLxchrhtQTS5Pxs1SYY494SkV0mu-8uDYtqjYIr-1RZgyqSbd5B7rLXxKBlcDi5p2eAroz8w3N8H3jH5Ld0UhYKUuhlRlR=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH8YZlu_GSwFIEGuInFYDbZ2vm0SpK7A_ZCxxkgnDkLxchrhtQTS5Pxs1SYY494SkV0mu-8uDYtqjYIr-1RZgyqSbd5B7rLXxKBlcDi5p2eAroz8w3N8H3jH5Ld0UhYKUuhlRlR=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHNFZcPXIMTHT80fBAUBJ79KgfNA0emHhkGt8-CrUyu-nQvBsKb2VJiMW3shui_nU5XhXxNIGPJ7sQfjNSnBXEDpCoBu2AMwIeu6_DX1E3b9fLoZDcW_aYfj-zLtcYG8iGUlzLyxxLnJntd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHNFZcPXIMTHT80fBAUBJ79KgfNA0emHhkGt8-CrUyu-nQvBsKb2VJiMW3shui_nU5XhXxNIGPJ7sQfjNSnBXEDpCoBu2AMwIeu6_DX1E3b9fLoZDcW_aYfj-zLtcYG8iGUlzLyxxLnJntd=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGm31DQC2WSYt0PIfCptXVLAn6OF743-DbrKkcHhU2kQZbyKtWZetkbhKVjxvpU1JR45hyWCz7leHCILMEpUSLMLQO4F3fJZ2wXnsuOhUXou7-EkNoXsYy-8xDNUSZ06A2I8uv7=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGm31DQC2WSYt0PIfCptXVLAn6OF743-DbrKkcHhU2kQZbyKtWZetkbhKVjxvpU1JR45hyWCz7leHCILMEpUSLMLQO4F3fJZ2wXnsuOhUXou7-EkNoXsYy-8xDNUSZ06A2I8uv7=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF37W4taH8YtwDu3DxmbY-pnhoFXVIsji6UR25Cva5VE1BkwaZRCSj-0Bpl6ZJtLtR9EVCXYbGWYNbyDvpdeNnB6zHvOeu4iY443HM7_63T8PGFb3Ev2R-YlSNfqVzrIlV9ixQD6Bkl3VNA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF37W4taH8YtwDu3DxmbY-pnhoFXVIsji6UR25Cva5VE1BkwaZRCSj-0Bpl6ZJtLtR9EVCXYbGWYNbyDvpdeNnB6zHvOeu4iY443HM7_63T8PGFb3Ev2R-YlSNfqVzrIlV9ixQD6Bkl3VNA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEnuoP-wjSaVdNzvX3TYtmkUOwIdzXkP2b4NS98YrlCXJSkNVv7k6k3BEoRsPoqnMgrlPHKw6KKa_0OupMOBoSpZ5cg_xFGulQZcJjL_05zOSuMC-XCZLwie2hTFtl_FkX2uCS5=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEnuoP-wjSaVdNzvX3TYtmkUOwIdzXkP2b4NS98YrlCXJSkNVv7k6k3BEoRsPoqnMgrlPHKw6KKa_0OupMOBoSpZ5cg_xFGulQZcJjL_05zOSuMC-XCZLwie2hTFtl_FkX2uCS5=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEJ3O_soh1xwdTGKFP1LT1fpZ6HPCq48aEUuZ904GRP4epzT1L67MkY5DdDggBxASEeBi0aGHetkwsN3NARQ3kkJcRsWjD1TdxJJrOWywuvHJVkV9dkMSma1oacR3cFPlXv-Zc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEJ3O_soh1xwdTGKFP1LT1fpZ6HPCq48aEUuZ904GRP4epzT1L67MkY5DdDggBxASEeBi0aGHetkwsN3NARQ3kkJcRsWjD1TdxJJrOWywuvHJVkV9dkMSma1oacR3cFPlXv-Zc=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH-9DazVkHMl5C6cl33PZlSk6w7Gy0zIPL6kZ1_LOQYEiM_SzKNDhJci8gnrrrpDu9hU8x7hqI-XvT2LfN4OD1WFj8KOhVwTzv3scGOTJjYN74om2gyXO-amVha970PEJrJg17OYBUfLd_L=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH-9DazVkHMl5C6cl33PZlSk6w7Gy0zIPL6kZ1_LOQYEiM_SzKNDhJci8gnrrrpDu9hU8x7hqI-XvT2LfN4OD1WFj8KOhVwTzv3scGOTJjYN74om2gyXO-amVha970PEJrJg17OYBUfLd_L=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGCcHW-LH8_qtg3OAIqWFzBHNQj_KhqG3gI_HV3mhjraxQUt_SpHKgAAyxbHzEsSjzIl4iSYDOVYm4V_zbAMvIwpqEhCzRbK74ZBTLYOVzoksMojuZeqte6sLx0b-p88yAJSj-soA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGCcHW-LH8_qtg3OAIqWFzBHNQj_KhqG3gI_HV3mhjraxQUt_SpHKgAAyxbHzEsSjzIl4iSYDOVYm4V_zbAMvIwpqEhCzRbK74ZBTLYOVzoksMojuZeqte6sLx0b-p88yAJSj-soA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHj4geFdQchVFeq6FZKi7pssNFrrL8uylcmPjCUxrhWqkgPXt8pxZJVtqVu47ap2ZZh9OLe8OMEdPvsyii4a2PJITw8BD8lJ09F7AYMXUKKdBYrYKH7rmyyYqkkf3wdhcTM55qADg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHj4geFdQchVFeq6FZKi7pssNFrrL8uylcmPjCUxrhWqkgPXt8pxZJVtqVu47ap2ZZh9OLe8OMEdPvsyii4a2PJITw8BD8lJ09F7AYMXUKKdBYrYKH7rmyyYqkkf3wdhcTM55qADg=s10000"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 1438,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 1052
+        },
+        {
+          "stars": 4,
+          "count": 255
+        },
+        {
+          "stars": 3,
+          "count": 72
+        },
+        {
+          "stars": 2,
+          "count": 27
+        },
+        {
+          "stars": 1,
+          "count": 32
+        }
+      ],
+      "location_rating": 5.0,
+      "reviews_breakdown": [
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 172,
+          "positive": 142,
+          "negative": 18,
+          "neutral": 12,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 91,
+          "positive": 80,
+          "negative": 6,
+          "neutral": 5,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 109,
+          "positive": 91,
+          "negative": 16,
+          "neutral": 2,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 109,
+          "positive": 100,
+          "negative": 2,
+          "neutral": 7,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE"
+        },
+        {
+          "name": "Dining",
+          "description": "Food and Beverage",
+          "total_mentioned": 45,
+          "positive": 38,
+          "negative": 5,
+          "neutral": 2,
+          "category_token": "2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A&engine=google_hotels_reviews&hl=en&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE"
+        },
+        {
+          "name": "Wellness",
+          "description": "Wellness",
+          "total_mentioned": 14,
+          "positive": 9,
+          "negative": 5,
+          "neutral": 0,
+          "category_token": "7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU&engine=google_hotels_reviews&hl=en&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Hot tub",
+        "Air conditioning",
+        "Pet-friendly",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChYI5NK56dbtpbMCGgovbS8wYzAxMTloEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Brewery Hotel - U Medvídků",
+      "description": "Casual hotel in a former brewery with Wi-Fi & breakfast, plus dining & a beer garden.",
+      "link": "https://umedvidku.cz/en/brewery-hotel/",
+      "property_token": "ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.082851999999995,
+        "longitude": 14.418728
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "185 US$",
+        "extracted_lowest": 185,
+        "before_taxes_fees": "161 US$",
+        "extracted_before_taxes_fees": 161
+      },
+      "total_rate": {
+        "lowest": "185 US$",
+        "extracted_lowest": 185,
+        "before_taxes_fees": "161 US$",
+        "extracted_before_taxes_fees": 161
+      },
+      "nearby_places": [
+        {
+          "name": "Staroměstská radnice",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "7 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "29 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "42 min"
+            }
+          ]
+        },
+        {
+          "name": "The Street Burgers, Street food and Cocktails, Prague 1",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/cCJAFjqgczO7xIceIlVrcDO66958KXydGIWpqNDzF005CXYC8JX19U-5bdBjDPTFtPKqqe0gVnCaT0YTfaCqzlvQwX46m877-enqpiPqJpEvlyaU_IsHslAP4kvePBC5Qw0kWpVA9YEmKJ9cnukslV39eRm2kA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/27000000/26990000/26988400/26988382/5ccaa732_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEAzoQ9qv5lDwGFOqYanTZhbwKDY75-6glVvqBOukhsj7zSXFGvfS5Mk-lc7DIa3Zlu_iJIsAf214AAKyiqW21KNNWiEdYEFsYq1nALsKpTfCkLVyNWh-ey7WMCa3RN0_duMiN3=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEAzoQ9qv5lDwGFOqYanTZhbwKDY75-6glVvqBOukhsj7zSXFGvfS5Mk-lc7DIa3Zlu_iJIsAf214AAKyiqW21KNNWiEdYEFsYq1nALsKpTfCkLVyNWh-ey7WMCa3RN0_duMiN3=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEjRDLK1xnZLRxv7DAnhW9FYpW1wclcOncApk-mcbebf462GFhmYlnucMQDJ9EHohGs-7XgL6HQ8XX_U7PbZn8nIbsiuos0SkTI_m1Xb21EP7r07QsV15tSTpggP1Nnn81gxgtJ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEjRDLK1xnZLRxv7DAnhW9FYpW1wclcOncApk-mcbebf462GFhmYlnucMQDJ9EHohGs-7XgL6HQ8XX_U7PbZn8nIbsiuos0SkTI_m1Xb21EP7r07QsV15tSTpggP1Nnn81gxgtJ=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/bt6Y6qZIl7UPCMTgDAukYkCdg3bybNQX9CCrLRNBXkCucFV2ClpsgHUpW5xatM_25837px2ouqNjnWtdKyFome6XyiJg2uhlLxGYJStwE-Js8lL_BLECbr9BGLrVw2N82nDb_EFrK4o42rEXKPSGt-TObRYnQQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/df/29/df294db58e6130e8fc652ccca6f078962933a3fc.jpeg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/wAcoGvs6XsNrU-m_bACjQ04k4paeC7Wq5eu_TSWgXqSQ4L5toozCpFCzH6fE7xYTDloY16tqyvUXzDsOf__kCEOFPzZqB6K_gMEpEqPUQE3jdMDqaT-APn6YxtFbuCKeE8ch4ssypXDuiP6KPmckkO95L7hXzQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/97/1c/971cfcc28e6a596d7f19034d6b1c2bf2e2aed52c.JPEG"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGltTPf8m-KoPoH3KfdStci6O8gtA13dyST_6-k_4LfSCV4R7MOJ_m7I5Hv3FrlJJLmrSNQBgrAC4hni8S1Ar_jX10edQ1R9YsH3uRXJwThGEg_8lMNbWLOYZEnhoXMdsTk8CHd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGltTPf8m-KoPoH3KfdStci6O8gtA13dyST_6-k_4LfSCV4R7MOJ_m7I5Hv3FrlJJLmrSNQBgrAC4hni8S1Ar_jX10edQ1R9YsH3uRXJwThGEg_8lMNbWLOYZEnhoXMdsTk8CHd=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEY0yB4mNOk9sxjNxue0tXcc5qJYw9zgfCloWDabNRPSYPmE9IYqOH_Ov5QIAjidkvLD1oLtW-VZHhaPYhmkZlnY_naJUSW85nixW9zMN3YW9E9BRWmcmhCpxRfvl_5duCmIhXZXw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEY0yB4mNOk9sxjNxue0tXcc5qJYw9zgfCloWDabNRPSYPmE9IYqOH_Ov5QIAjidkvLD1oLtW-VZHhaPYhmkZlnY_naJUSW85nixW9zMN3YW9E9BRWmcmhCpxRfvl_5duCmIhXZXw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH178luJ3JECno9FpQCjN7pcs8J1P56WMAGiZHFQEfMV4M5bk0qBa9V-S5TDVZtGUtD-lkkKV2rFGOoQJ1dFP2vXDQ5LWtQCzWImJaU8_GafYvUh0mHpBq-MHG82sUavm16-qtu=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH178luJ3JECno9FpQCjN7pcs8J1P56WMAGiZHFQEfMV4M5bk0qBa9V-S5TDVZtGUtD-lkkKV2rFGOoQJ1dFP2vXDQ5LWtQCzWImJaU8_GafYvUh0mHpBq-MHG82sUavm16-qtu=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGm5dKf7sp3isMFha8Ill4eNisJPdIvzcKyZwiPvx903keZgqbxy9gWYybvVNhu8P6o_yM_59vlaiq9ZeAkvgjf4CAhOUlC5rxIHb72-ug2jvM31qi_b8GS1Q-Hb1pxzJHw5Mkh=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGm5dKf7sp3isMFha8Ill4eNisJPdIvzcKyZwiPvx903keZgqbxy9gWYybvVNhu8P6o_yM_59vlaiq9ZeAkvgjf4CAhOUlC5rxIHb72-ug2jvM31qi_b8GS1Q-Hb1pxzJHw5Mkh=s10000"
+        }
+      ],
+      "overall_rating": 4.5,
+      "reviews": 279,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 207
+        },
+        {
+          "stars": 4,
+          "count": 41
+        },
+        {
+          "stars": 3,
+          "count": 10
+        },
+        {
+          "stars": 2,
+          "count": 4
+        },
+        {
+          "stars": 1,
+          "count": 17
+        }
+      ],
+      "location_rating": 4.7,
+      "reviews_breakdown": [
+        {
+          "name": "Bar",
+          "description": "Bar or lounge",
+          "total_mentioned": 34,
+          "positive": 31,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE&engine=google_hotels_reviews&hl=en&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB"
+        },
+        {
+          "name": "Dining",
+          "description": "Food and Beverage",
+          "total_mentioned": 30,
+          "positive": 26,
+          "negative": 3,
+          "neutral": 1,
+          "category_token": "2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A&engine=google_hotels_reviews&hl=en&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 25,
+          "positive": 21,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB"
+        },
+        {
+          "name": "Wellness",
+          "description": "Wellness",
+          "total_mentioned": 7,
+          "positive": 7,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU&engine=google_hotels_reviews&hl=en&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 33,
+          "positive": 28,
+          "negative": 4,
+          "neutral": 1,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB"
+        },
+        {
+          "name": "Restaurant",
+          "description": "Restaurant",
+          "total_mentioned": 17,
+          "positive": 15,
+          "negative": 0,
+          "neutral": 2,
+          "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Air conditioning",
+        "Bar",
+        "Restaurant",
+        "Airport shuttle",
+        "Accessible",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIit26t8nwwLyzARoNL2cvMTFoeXp5dG1saxAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Plaza Prague Hotel",
+      "description": "Unfussy rooms in a relaxed property offering an Italian restaurant & meeting space, plus a gym.",
+      "link": "http://www.plazahotel.cz/",
+      "property_token": "ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.1078245,
+        "longitude": 14.4501103
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "168 US$",
+        "extracted_lowest": 168,
+        "before_taxes_fees": "146 US$",
+        "extracted_before_taxes_fees": 146
+      },
+      "total_rate": {
+        "lowest": "168 US$",
+        "extracted_lowest": 168,
+        "before_taxes_fees": "146 US$",
+        "extracted_before_taxes_fees": 146
+      },
+      "nearby_places": [
+        {
+          "name": "National Museum",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Ortenovo náměstí",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "28 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "1 hr 1 min"
+            }
+          ]
+        },
+        {
+          "name": "Puglia Bistrot",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGOjK76PwsNMkzzXxad_10dVWeENGKgfuHWgqvGSzRrtcXp-x8GeG0uWSX5fgv_XoU5Dgm_gov5L51mCo5I3WZznMKrRpu8t3oQ0qlNM2xxO6BbF2fhdrFKlOucqWahIZVPj-NxsHCESuY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGOjK76PwsNMkzzXxad_10dVWeENGKgfuHWgqvGSzRrtcXp-x8GeG0uWSX5fgv_XoU5Dgm_gov5L51mCo5I3WZznMKrRpu8t3oQ0qlNM2xxO6BbF2fhdrFKlOucqWahIZVPj-NxsHCESuY=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHEFiDO7brJG7fLhbs7RTmYpNNnL6wzHfrFF7Wt3ug6DZQHWjJk0DYduZstsAxX8Pk-zkADCKDpmBjxDsk85OVloCrUyOPt64YOb_W1G1Fz3u6w3jkN58u-Bo5aKVnYhJoHutMhtkSXaXQJ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHEFiDO7brJG7fLhbs7RTmYpNNnL6wzHfrFF7Wt3ug6DZQHWjJk0DYduZstsAxX8Pk-zkADCKDpmBjxDsk85OVloCrUyOPt64YOb_W1G1Fz3u6w3jkN58u-Bo5aKVnYhJoHutMhtkSXaXQJ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFO5W2yTUp7fw-74vSC1vFMob4zm8z0DrEYWb73uWskNH-7P5HCJJTwaerMrDVD3v-BbdrV12FSgXPH6dH1WFGdHSkEeHMO-V2eNqbkHRmXVpqxj4MLxlCN0y40IKjeUD3yv8cUlHKslaY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFO5W2yTUp7fw-74vSC1vFMob4zm8z0DrEYWb73uWskNH-7P5HCJJTwaerMrDVD3v-BbdrV12FSgXPH6dH1WFGdHSkEeHMO-V2eNqbkHRmXVpqxj4MLxlCN0y40IKjeUD3yv8cUlHKslaY=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEYQbYx2jKe0YmxLqH9vUoClumNFvPY14eml_mtn-piy8a44kDEIYk5nXVSq2_4V3Dfe3Fphn19I3GmpjHogHudWHrpGKxFg67XOGrGVttB8JzWgNaRHbmXqqboI9FlmEM-eiHrOyoJdoM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEYQbYx2jKe0YmxLqH9vUoClumNFvPY14eml_mtn-piy8a44kDEIYk5nXVSq2_4V3Dfe3Fphn19I3GmpjHogHudWHrpGKxFg67XOGrGVttB8JzWgNaRHbmXqqboI9FlmEM-eiHrOyoJdoM=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHpAuy6YriqOj9SZhu6veyGgNwRWhYs1a_6gYVZT53-4MprT66ytp9t-Hw0fi_Nz3iRatQSJkL1BcVJTXK9JWlFaeMUv7AoaJ5llYaZW83BMSYQ6O5y8bNZmSjLCTfCnTHyfRcbSOiMDpo=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHpAuy6YriqOj9SZhu6veyGgNwRWhYs1a_6gYVZT53-4MprT66ytp9t-Hw0fi_Nz3iRatQSJkL1BcVJTXK9JWlFaeMUv7AoaJ5llYaZW83BMSYQ6O5y8bNZmSjLCTfCnTHyfRcbSOiMDpo=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF3_QPSGp-QJV4kw4XbbI0P6Bsxre0j6uAmPIvTqLCdsSmHMO9uHw5JgBD-B1W8U70xUAa3QsIM4i4LFVSx0iE2f6NgTuox-0nkiNXpIa3ODiRcINgzRbQdj861OkcifVrND95ZHbTNLVo=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF3_QPSGp-QJV4kw4XbbI0P6Bsxre0j6uAmPIvTqLCdsSmHMO9uHw5JgBD-B1W8U70xUAa3QsIM4i4LFVSx0iE2f6NgTuox-0nkiNXpIa3ODiRcINgzRbQdj861OkcifVrND95ZHbTNLVo=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGlqT30b5hTQ3Wlw0AdL8A5awmG9_eZ5WmRWAZ5U5VSWvx_0ITAFvjlF4aElivmonv5q8KdnTgL2ibUFRluud5SXNsaL9qmOcqHPeTus70ZpwoSc37nmOmlv0n9VbP6Dp6N8RLOthAXprY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGlqT30b5hTQ3Wlw0AdL8A5awmG9_eZ5WmRWAZ5U5VSWvx_0ITAFvjlF4aElivmonv5q8KdnTgL2ibUFRluud5SXNsaL9qmOcqHPeTus70ZpwoSc37nmOmlv0n9VbP6Dp6N8RLOthAXprY=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHQ5elfq0ygpbn4B60W2FYnDZsvFs-hJMyP6bnu3DwQehD6xiiTDb2WfxNhIFU5DFbg6UVLhicoXiq-tHaBkzfzrGVPGKpNinhUIQm9VyqqTI4157LhcVvtZsMrAK1Zlu9Y0I0_1PqsFdPn=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHQ5elfq0ygpbn4B60W2FYnDZsvFs-hJMyP6bnu3DwQehD6xiiTDb2WfxNhIFU5DFbg6UVLhicoXiq-tHaBkzfzrGVPGKpNinhUIQm9VyqqTI4157LhcVvtZsMrAK1Zlu9Y0I0_1PqsFdPn=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH4gbz-atlpGD4jLvasNdO3EUxtVkz9oC_XbuR9Dwdclx1F3D3G8YqpxkPnc2r3Afuj12mB7jsp30KLvfAVixUsIzC1EkaWhYpw88aYKk_6qxki4Pzp8TmoLm6g9ftUO9Co3YsrzUqrgYxF=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH4gbz-atlpGD4jLvasNdO3EUxtVkz9oC_XbuR9Dwdclx1F3D3G8YqpxkPnc2r3Afuj12mB7jsp30KLvfAVixUsIzC1EkaWhYpw88aYKk_6qxki4Pzp8TmoLm6g9ftUO9Co3YsrzUqrgYxF=s10000"
+        }
+      ],
+      "overall_rating": 4.4,
+      "reviews": 2933,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 1913
+        },
+        {
+          "stars": 4,
+          "count": 601
+        },
+        {
+          "stars": 3,
+          "count": 238
+        },
+        {
+          "stars": 2,
+          "count": 83
+        },
+        {
+          "stars": 1,
+          "count": 98
+        }
+      ],
+      "location_rating": 3.3,
+      "reviews_breakdown": [
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 148,
+          "positive": 123,
+          "negative": 16,
+          "neutral": 9,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 218,
+          "positive": 200,
+          "negative": 16,
+          "neutral": 2,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB"
+        },
+        {
+          "name": "Parking",
+          "description": "Parking",
+          "total_mentioned": 58,
+          "positive": 32,
+          "negative": 19,
+          "neutral": 7,
+          "category_token": "eeD4wnica1yRnFiSmp5fVDl5eUBiUXZmXjoDjAEAtMcMAQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=eeD4wnica1yRnFiSmp5fVDl5eUBiUXZmXjoDjAEAtMcMAQ&engine=google_hotels_reviews&hl=en&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 219,
+          "positive": 180,
+          "negative": 33,
+          "neutral": 6,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 128,
+          "positive": 102,
+          "negative": 22,
+          "neutral": 4,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB"
+        },
+        {
+          "name": "Restaurant",
+          "description": "Restaurant",
+          "total_mentioned": 67,
+          "positive": 54,
+          "negative": 9,
+          "neutral": 4,
+          "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Hot tub",
+        "Air conditioning",
+        "Pet-friendly",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Kitchen in some rooms",
+        "Airport shuttle",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIgJK1mOWEnK1XGgsvZy8xdmdfNV90ehAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Hotel UNIQUE",
+      "link": "https://www.hotelunique.cz/",
+      "property_token": "ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0740443,
+        "longitude": 14.438300499999999
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "170 US$",
+        "extracted_lowest": 170,
+        "before_taxes_fees": "154 US$",
+        "extracted_before_taxes_fees": 154
+      },
+      "total_rate": {
+        "lowest": "170 US$",
+        "extracted_lowest": 170,
+        "before_taxes_fees": "154 US$",
+        "extracted_before_taxes_fees": 154
+      },
+      "nearby_places": [
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "35 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "42 min"
+            }
+          ]
+        },
+        {
+          "name": "Restaurace Kravín",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF32JRuzlbvsS0CVvU6ztDHcFpSbqTi0hhopxHvmTsHwXZ4RFWxDCyprI3BX2Gyf13FN3CB_iJG8WoBOIrqvt1uB-mHYoofTZVXppTl-DEEdT32P_USO0rmEdkR03BdAtrmV1RgpXu43gFd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF32JRuzlbvsS0CVvU6ztDHcFpSbqTi0hhopxHvmTsHwXZ4RFWxDCyprI3BX2Gyf13FN3CB_iJG8WoBOIrqvt1uB-mHYoofTZVXppTl-DEEdT32P_USO0rmEdkR03BdAtrmV1RgpXu43gFd=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEC_j2rLoqqY_4lWZ9n1wDTfW_Fb4YQNfDb5WgS0axu823CJB8RHrfRRG9v9JhWJq1koeoY8Gzt_Mxku-w-_0C-YZ7McQ-GShHZbX7__3F-X1DEuE-SIRv3hhEMGlCVKR0f1kBAozVvpPQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEC_j2rLoqqY_4lWZ9n1wDTfW_Fb4YQNfDb5WgS0axu823CJB8RHrfRRG9v9JhWJq1koeoY8Gzt_Mxku-w-_0C-YZ7McQ-GShHZbX7__3F-X1DEuE-SIRv3hhEMGlCVKR0f1kBAozVvpPQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFQ-C0-g7KNt5sPrp7twyragLy4IK5188yzWVzY3VGB4Z7nZNpJy9osiIPL3U_piGDEHVN3mXiXt7m0frt3vK--AyBSgZoA3omAxkIbBVOehpKnzJmu8j7Jch_VDFWSbUcwFQXk6BjJtGxS=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFQ-C0-g7KNt5sPrp7twyragLy4IK5188yzWVzY3VGB4Z7nZNpJy9osiIPL3U_piGDEHVN3mXiXt7m0frt3vK--AyBSgZoA3omAxkIbBVOehpKnzJmu8j7Jch_VDFWSbUcwFQXk6BjJtGxS=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFh-obHZAOcu04Q5ByZGjtz-tybHfy7h1LvLGsjFe8MxDby-r1Z1iGTGkzv-91MMVCFfLXdVf-2TsYyCv6FCZ820tGayxhblwTNCCAViV_XXPn4SU1VtuVZ5Dh_97W_IMNVFkfF9fbKuELY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFh-obHZAOcu04Q5ByZGjtz-tybHfy7h1LvLGsjFe8MxDby-r1Z1iGTGkzv-91MMVCFfLXdVf-2TsYyCv6FCZ820tGayxhblwTNCCAViV_XXPn4SU1VtuVZ5Dh_97W_IMNVFkfF9fbKuELY=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGhoPSYiGcrt0a2HMY4yd2MNxRcxZj7Q-MclpnG9ibngDDk1GZcf8cG-ZcgRaB9vHymwF_h2WE9VaI6YE6Bi2bTNaErP21e88YAAFe891e1l7rMbSMfOYEeLVCbT_uINKTjrMr43QV9yZJV=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGhoPSYiGcrt0a2HMY4yd2MNxRcxZj7Q-MclpnG9ibngDDk1GZcf8cG-ZcgRaB9vHymwF_h2WE9VaI6YE6Bi2bTNaErP21e88YAAFe891e1l7rMbSMfOYEeLVCbT_uINKTjrMr43QV9yZJV=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGHC2W3E-CkmLu1uO5xAP-7TYHVvRg56KlxNYaZekVnQgOt8K6pbCHFBi8rdU-3wwUU7j8T2iFgJ5ZVfv8h8jgi3TFmCbDIVC0eLTAeAzKUoJyIPERUMSTE4Pg5NqMXabNYa8nXylIbQig=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGHC2W3E-CkmLu1uO5xAP-7TYHVvRg56KlxNYaZekVnQgOt8K6pbCHFBi8rdU-3wwUU7j8T2iFgJ5ZVfv8h8jgi3TFmCbDIVC0eLTAeAzKUoJyIPERUMSTE4Pg5NqMXabNYa8nXylIbQig=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEmHOvbc98igzYQQPEg5LdiQ0afjbLt0i5XM5RDI7_hVVQzbZJ-oBSeGKjLZm9AWFbiavMFyJ41mc1M05dU7yBxbGwKVYTDuNqxWKRjlQnBiaN8fb6aENAXPY3gN8zJ3Wfx_zL2braZrYdn=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEmHOvbc98igzYQQPEg5LdiQ0afjbLt0i5XM5RDI7_hVVQzbZJ-oBSeGKjLZm9AWFbiavMFyJ41mc1M05dU7yBxbGwKVYTDuNqxWKRjlQnBiaN8fb6aENAXPY3gN8zJ3Wfx_zL2braZrYdn=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/SG7JeO9U714yJfZnoMq8nA6bwcyMniiiSo19Fs2z4CBWOcYRrSSmJwgdU0R7smHk0nXpZ7jQQC6IX3gdbrCSRGdgLG_h4yKwXVyygr4nAGWoLhj_0cBk1gAAzDAghB--KONKPR5TJugmcGI0nYUGPwMT9VVQQQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/15/152724/152724a_hb_ro_032_20250428_113522.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE2wmcaNsbBySSN1ubdDmqclxtbT8ki7xH04oDzH-nqCBXgs5jfy_3tVshrk0g5dymNZEri0PgDTnUAIxdqKyrJS_fOnutuggXmZrk86w_lCBXlrqmT1YH-b256DArzNMEZd_aGC-yQZ0Vb=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE2wmcaNsbBySSN1ubdDmqclxtbT8ki7xH04oDzH-nqCBXgs5jfy_3tVshrk0g5dymNZEri0PgDTnUAIxdqKyrJS_fOnutuggXmZrk86w_lCBXlrqmT1YH-b256DArzNMEZd_aGC-yQZ0Vb=s10000"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 89,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 65
+        },
+        {
+          "stars": 4,
+          "count": 16
+        },
+        {
+          "stars": 3,
+          "count": 4
+        },
+        {
+          "stars": 2,
+          "count": 1
+        },
+        {
+          "stars": 1,
+          "count": 3
+        }
+      ],
+      "location_rating": 4.0,
+      "reviews_breakdown": [
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 13,
+          "positive": 13,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 13,
+          "positive": 11,
+          "negative": 0,
+          "neutral": 2,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE"
+        },
+        {
+          "name": "Sleep",
+          "description": "Sleep",
+          "total_mentioned": 6,
+          "positive": 4,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc&engine=google_hotels_reviews&hl=en&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 10,
+          "positive": 9,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 7,
+          "positive": 7,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 6,
+          "positive": 5,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIme-6mKm_iPcnGg0vZy8xMXg1dnEyYjd3EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Prague Season Hotel",
+      "link": "http://www.pragueseason.com/",
+      "property_token": "ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-06-05&check_out_date=2026-06-06&children=0&currency=USD&engine=google_hotels&gl=cz&hl=en&hotel_class=3&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB&q=Prague+hotels",
+      "gps_coordinates": {
+        "latitude": 50.0715046,
+        "longitude": 14.430998599999999
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "10:00 AM",
+      "rate_per_night": {
+        "lowest": "140 US$",
+        "extracted_lowest": 140,
+        "before_taxes_fees": "121 US$",
+        "extracted_before_taxes_fees": 121
+      },
+      "total_rate": {
+        "lowest": "140 US$",
+        "extracted_lowest": 140,
+        "before_taxes_fees": "121 US$",
+        "extracted_before_taxes_fees": 121
+      },
+      "nearby_places": [
+        {
+          "name": "Charles Bridge",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "9 min"
+            }
+          ]
+        },
+        {
+          "name": "Zvonařka",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Václav Havel Airport Prague",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "31 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "51 min"
+            }
+          ]
+        },
+        {
+          "name": "Gruzínská Restaurace Samefo",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFbkhWLKufmdbSHoWVOJXfJetJBgI0xcrtAYOdUgho80H7nsZ62FtKqdfalwH_GVOx-cnZaELqbo6hCbwIu7GfLg5-Sso3VPQIEKeUgCOsrOOkKT1C50R6dnGtGyVYGeyFCs9ZE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFbkhWLKufmdbSHoWVOJXfJetJBgI0xcrtAYOdUgho80H7nsZ62FtKqdfalwH_GVOx-cnZaELqbo6hCbwIu7GfLg5-Sso3VPQIEKeUgCOsrOOkKT1C50R6dnGtGyVYGeyFCs9ZE=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFigXbdF2cUX_zw-L-Muwjma18wy4ahefH-5LeIUdUnhPfQlQeo5oYqpunK3fnPICPZIxK3lYPhNAHMxs2xq2JjMzr6lG4MGhgV6m-s92A92LtCTJHOMTXanM72bOEFOJ1bWhVS_w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFigXbdF2cUX_zw-L-Muwjma18wy4ahefH-5LeIUdUnhPfQlQeo5oYqpunK3fnPICPZIxK3lYPhNAHMxs2xq2JjMzr6lG4MGhgV6m-s92A92LtCTJHOMTXanM72bOEFOJ1bWhVS_w=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFJi6BD599tIesgzTkLw358OhHeRip7aGr7GWZaKoJCGTmP6b0NlInwgssQ21Gx4vN4aD46CP3EVLch2vifnJMK96fbVAk6Ll-6Ws-L_KrXUpsnrMvUSD_nNuCZYAFmBM1hAOpSWQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFJi6BD599tIesgzTkLw358OhHeRip7aGr7GWZaKoJCGTmP6b0NlInwgssQ21Gx4vN4aD46CP3EVLch2vifnJMK96fbVAk6Ll-6Ws-L_KrXUpsnrMvUSD_nNuCZYAFmBM1hAOpSWQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGaWzZVm4knLynaxXK6eUmQrWCN-FhU-I7yZusVHYY7hI7ckQHmdPWP0fl4l_lOFeELBWDIN1iqG6Q_YDKQPeWwFP7z_x6aGoektdQGFwHCcA6luvCkerL1cmT66rZQFA1RAx_4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGaWzZVm4knLynaxXK6eUmQrWCN-FhU-I7yZusVHYY7hI7ckQHmdPWP0fl4l_lOFeELBWDIN1iqG6Q_YDKQPeWwFP7z_x6aGoektdQGFwHCcA6luvCkerL1cmT66rZQFA1RAx_4=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEeqx9dn9uVJ3giM1xLd5Cnxoe17cWkFSTkipKYzdlSes1Xst233RFNirsba3ZgSB-Y8miWF-5emVhUvb9JGiKa3Is_swsDjWapUzKxVAojhyVB-XTyo-3e3QK1OLsJRU2t=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEeqx9dn9uVJ3giM1xLd5Cnxoe17cWkFSTkipKYzdlSes1Xst233RFNirsba3ZgSB-Y8miWF-5emVhUvb9JGiKa3Is_swsDjWapUzKxVAojhyVB-XTyo-3e3QK1OLsJRU2t=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/6uTKtV1leRlcTlLa5KgsfTY_pe8bxX0ydw5LGSdB0HqFSK_UHKNz7A4BCGPb6vY-NLPURAP1INklu_-3yD4MKZGRS3ojVuGfEWiq1VEySXwNZP1VCf6Uj8JXy5f3S4ifAibKxyBIiCkqRMMCGCSIpANbTmzsHOI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/6f/45/6f456c4f9f425b69a9d09d269cab0e6642d2042a.JPEG"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE8eE7L9Z_BGm3SklO2JnsMSZilxNuNVmepqXxd6JIMYrgzVSLN5PpeJw4TDK0C63zDhqAmkE67bDzVr32MId0lSg0v2Cxuo4YlAN50zeoN7Okvg4W9c-kA5sk-UHtYJxAFxJWbEQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE8eE7L9Z_BGm3SklO2JnsMSZilxNuNVmepqXxd6JIMYrgzVSLN5PpeJw4TDK0C63zDhqAmkE67bDzVr32MId0lSg0v2Cxuo4YlAN50zeoN7Okvg4W9c-kA5sk-UHtYJxAFxJWbEQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH7GU5BNJJ1iplZOZ_-o4wAWDbB-KA0UMFABM6u4GBSaY1DOMuE9bOxrp3Jt8rcUIcC_Ppie3EHD1Wvuvzd4mou7jpq__nFm9dY_axOMRhXciM3CqP5V9Qzc2JF_dLuQUmovFU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH7GU5BNJJ1iplZOZ_-o4wAWDbB-KA0UMFABM6u4GBSaY1DOMuE9bOxrp3Jt8rcUIcC_Ppie3EHD1Wvuvzd4mou7jpq__nFm9dY_axOMRhXciM3CqP5V9Qzc2JF_dLuQUmovFU=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHgqdpYAMUk3d7pIXBYJy-5WSKg7CpLjIT6Vy1YJjwkCdGOGsLW0zRPKU_0nTO6NByWEVhvcTGRb_6QpcvNsDiAUUyWNjfQyxsRk83LrQfpPVnzx8LT73mWroc5mWzFnPZW3fao=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHgqdpYAMUk3d7pIXBYJy-5WSKg7CpLjIT6Vy1YJjwkCdGOGsLW0zRPKU_0nTO6NByWEVhvcTGRb_6QpcvNsDiAUUyWNjfQyxsRk83LrQfpPVnzx8LT73mWroc5mWzFnPZW3fao=s10000"
+        }
+      ],
+      "overall_rating": 4.2,
+      "reviews": 605,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 333
+        },
+        {
+          "stars": 4,
+          "count": 143
+        },
+        {
+          "stars": 3,
+          "count": 73
+        },
+        {
+          "stars": 2,
+          "count": 33
+        },
+        {
+          "stars": 1,
+          "count": 23
+        }
+      ],
+      "location_rating": 4.2,
+      "reviews_breakdown": [
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 38,
+          "positive": 27,
+          "negative": 7,
+          "neutral": 4,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 36,
+          "positive": 28,
+          "negative": 4,
+          "neutral": 4,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 40,
+          "positive": 32,
+          "negative": 6,
+          "neutral": 2,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 33,
+          "positive": 29,
+          "negative": 4,
+          "neutral": 0,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB"
+        },
+        {
+          "name": "Sleep",
+          "description": "Sleep",
+          "total_mentioned": 20,
+          "positive": 8,
+          "negative": 10,
+          "neutral": 2,
+          "category_token": "9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc&engine=google_hotels_reviews&hl=en&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB"
+        },
+        {
+          "name": "Transit",
+          "description": "Public transit",
+          "total_mentioned": 18,
+          "positive": 14,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "o5NNbnica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJ4_IQCAMAFAMO2g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=o5NNbnica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJ4_IQCAMAFAMO2g&engine=google_hotels_reviews&hl=en&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Pet-friendly",
+        "Bar",
+        "Room service",
+        "Kitchen in some rooms",
+        "Airport shuttle",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIvoz6oI76w6fhARoNL2cvMTFubnp2eHA0MhAB"
+    }
+  ]
+}
