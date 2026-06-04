@@ -17,9 +17,11 @@ OPENAI_API_KEY  = ENV.fetch("OPENAI_API_KEY")
 
 CHECK_IN_DATE = ENV.fetch("HOTEL_CHECK_IN_DATE") { (Date.today + 1).iso8601 }
 CHECK_OUT_DATE = ENV.fetch("HOTEL_CHECK_OUT_DATE") { (Date.today + 2).iso8601 }
+HOTEL_DESTINATION = ENV.fetch("HOTEL_DESTINATION", "Dresden")
+HOTEL_COUNTRY = ENV.fetch("HOTEL_COUNTRY", "de")
 HOTEL_ADULTS = ENV.fetch("HOTEL_ADULTS", "2")
 HOTEL_CLASS = ENV.fetch("HOTEL_CLASS", "4")
-HOTEL_RESULT_LIMIT = ENV.fetch("HOTEL_RESULT_LIMIT", "1").to_i
+HOTEL_RESULT_LIMIT = ENV.fetch("HOTEL_RESULT_LIMIT", "10").to_i
 HOTEL_SEARCH_PAGES = ENV.fetch("HOTEL_SEARCH_PAGES", "1").to_i
 HOTEL_PHOTO_LIMIT = ENV.fetch("HOTEL_PHOTO_LIMIT", "1").to_i
 FETCH_HOTEL_PHOTOS = ENV.fetch("FETCH_HOTEL_PHOTOS", "1") == "1"
@@ -28,10 +30,6 @@ SERPAPI_DEBUG_STDOUT = ENV.fetch("SERPAPI_DEBUG_STDOUT", "0") == "1"
 VISION_DEBUG = ENV.fetch("VISION_DEBUG", "1") != "0"
 VISION_DEBUG_STDOUT = ENV.fetch("VISION_DEBUG_STDOUT", "0") == "1"
 VISION_DEBUG_DIR = ENV.fetch("VISION_DEBUG_DIR", "vision_debug")
-
-if Date.iso8601(CHECK_OUT_DATE) <= Date.iso8601(CHECK_IN_DATE)
-  abort "HOTEL_CHECK_OUT_DATE must be after HOTEL_CHECK_IN_DATE"
-end
 
 RubyLLM.configure do |config|
   config.openai_api_key = OPENAI_API_KEY
@@ -218,8 +216,14 @@ class CoffeeMachineDetector
   end
 
   def self.next_debug_index
-    @debug_index ||= 0
+    @debug_index ||= existing_debug_indices.max.to_i
     @debug_index += 1
+  end
+
+  def self.existing_debug_indices
+    Dir.glob(File.join(VISION_DEBUG_DIR, "vision_response_*.json")).filter_map do |path|
+      File.basename(path).match(/vision_response_(\d+)\.json/)&.[](1)&.to_i
+    end
   end
 end
 
@@ -227,24 +231,67 @@ end
 # Google Hotels analyzer
 # ------------------------------------------------------------
 
-class PragueHotelCoffeeAnalyzer
-  def initialize
-    @client =
-      SerpApi::Client.new(
-        api_key: SERPAPI_API_KEY
-      )
+class HotelCoffeeAnalyzer
+  def self.analyze(api_key:, **params)
+    new(api_key: api_key).analyze(**params)
   end
 
-  def run
-    hotels = fetch_star_hotels
+  def initialize(api_key:)
+    @client = SerpApi::Client.new(api_key: api_key)
+  end
+
+  def analyze(
+    destination:,
+    country:,
+    check_in_date:,
+    check_out_date:,
+    adults:,
+    hotel_class:,
+    result_limit:,
+    search_pages:,
+    photo_limit:,
+    fetch_hotel_photos:,
+    serpapi_debug:,
+    serpapi_debug_stdout:,
+    results_path: "coffee_machine_results.json"
+  )
+    result_limit = Integer(result_limit)
+    search_pages = Integer(search_pages)
+    photo_limit = Integer(photo_limit)
+
+    validate_analysis_params(
+      check_in_date: check_in_date,
+      check_out_date: check_out_date,
+      result_limit: result_limit,
+      search_pages: search_pages,
+      photo_limit: photo_limit
+    )
+
+    hotels =
+      fetch_star_hotels(
+        destination: destination,
+        country: country,
+        check_in_date: check_in_date,
+        check_out_date: check_out_date,
+        adults: adults,
+        hotel_class: hotel_class,
+        result_limit: result_limit,
+        search_pages: search_pages,
+        serpapi_debug: serpapi_debug,
+        serpapi_debug_stdout: serpapi_debug_stdout
+      )
 
     puts
-    puts "Found #{hotels.size} #{HOTEL_CLASS}-star hotels"
+    puts "Found #{hotels.size} hotel candidate(s) for #{hotel_class}-star search"
     puts
 
     results =
       hotels.map do |hotel|
-        analyze_hotel(hotel)
+        analyze_hotel(
+          hotel,
+          photo_limit: photo_limit,
+          fetch_hotel_photos: fetch_hotel_photos
+        )
       end
 
     puts
@@ -252,47 +299,75 @@ class PragueHotelCoffeeAnalyzer
     puts "FINAL RESULTS"
     puts "=" * 80
 
-    puts JSON.pretty_generate(results)
+    results_json = JSON.pretty_generate(results)
+    puts results_json
 
-    File.write(
-      "coffee_machine_results.json",
-      JSON.pretty_generate(results)
-    )
+    File.write(results_path, results_json)
 
     puts
-    puts "Saved to coffee_machine_results.json"
+    puts "Saved to #{results_path}"
+
+    results
   end
 
   private
 
-  def fetch_star_hotels
-    puts "Fetching Prague #{HOTEL_CLASS}-star hotels from #{CHECK_IN_DATE} to #{CHECK_OUT_DATE}..."
+  def validate_analysis_params(check_in_date:, check_out_date:, result_limit:, search_pages:, photo_limit:)
+    if Date.iso8601(check_out_date) <= Date.iso8601(check_in_date)
+      raise ArgumentError, "check_out_date must be after check_in_date"
+    end
+
+    raise ArgumentError, "result_limit must be greater than or equal to 0" if result_limit.negative?
+    raise ArgumentError, "search_pages must be greater than or equal to 0" if search_pages.negative?
+    raise ArgumentError, "photo_limit must be greater than or equal to 0" if photo_limit.negative?
+  end
+
+  def fetch_star_hotels(
+    destination:,
+    country:,
+    check_in_date:,
+    check_out_date:,
+    adults:,
+    hotel_class:,
+    result_limit:,
+    search_pages:,
+    serpapi_debug:,
+    serpapi_debug_stdout:
+  )
+    puts "Fetching #{destination} #{hotel_class}-star hotels from #{check_in_date} to #{check_out_date}..."
+
+    return [] if result_limit.zero?
 
     params = {
       engine: "google_hotels",
-      q: "Prague hotels",
-      check_in_date: CHECK_IN_DATE,
-      check_out_date: CHECK_OUT_DATE,
-      adults: HOTEL_ADULTS,
-      hotel_class: HOTEL_CLASS,
-      gl: "cz",
+      q: "#{destination} hotels",
+      check_in_date: check_in_date,
+      check_out_date: check_out_date,
+      adults: adults,
+      hotel_class: hotel_class,
+      gl: country,
       hl: "en"
     }
 
     hotels = []
 
-    HOTEL_SEARCH_PAGES.times do |page|
+    search_pages.times do |page|
       results = @client.search(params)
-      debug_serpapi_response(results, page)
+      debug_serpapi_response(
+        results,
+        page,
+        serpapi_debug: serpapi_debug,
+        serpapi_debug_stdout: serpapi_debug_stdout
+      )
 
-      matching_hotels = extract_hotels(results)
+      matching_hotels = extract_hotels(results, hotel_class: hotel_class)
 
       puts "Page #{page + 1}: properties: #{values_array(results, :properties).size}, ads: #{values_array(results, :ads).size}, non-matching: #{values_array(results, :non_matching_properties).size}, extracted hotels: #{matching_hotels.size}"
 
       hotels.concat(matching_hotels)
       hotels = deduplicate_hotels(hotels)
 
-      break if hotels.size >= HOTEL_RESULT_LIMIT
+      break if hotels.size >= result_limit
 
       next_page_token =
         dig_value(results, :serpapi_pagination, :next_page_token) ||
@@ -303,7 +378,11 @@ class PragueHotelCoffeeAnalyzer
       params = params.merge(next_page_token: next_page_token)
     end
 
-    hotels.first(HOTEL_RESULT_LIMIT)
+    selected_hotels = hotels.first(result_limit)
+
+    puts "Collected #{hotels.size} hotel candidate(s); selected #{selected_hotels.size}."
+
+    selected_hotels
   end
 
   def deduplicate_hotels(hotels)
@@ -312,17 +391,19 @@ class PragueHotelCoffeeAnalyzer
     end
   end
 
-  def extract_hotels(results)
+  def extract_hotels(results, hotel_class:)
     properties = values_array(results, :properties)
     ads = values_array(results, :ads)
+    non_matching_properties = values_array(results, :non_matching_properties)
 
     property_hotels = properties.select { |hotel| value(hotel, :type).to_s == "hotel" }
-    exact_property_hotels = property_hotels.select { |hotel| matching_star_hotel?(hotel) }
+    exact_property_hotels = property_hotels.select { |hotel| matching_star_hotel?(hotel, hotel_class: hotel_class) }
 
     primary_hotels = exact_property_hotels.empty? ? property_hotels : exact_property_hotels
-    ad_hotels = ads.select { |hotel| matching_star_hotel?(hotel) }
+    ad_hotels = ads.select { |hotel| matching_star_hotel?(hotel, hotel_class: hotel_class) }
+    fallback_hotels = non_matching_properties.select { |hotel| value(hotel, :type).to_s == "hotel" }
 
-    deduplicate_hotels(primary_hotels + ad_hotels)
+    deduplicate_hotels(primary_hotels + ad_hotels + fallback_hotels)
   end
 
   def value(hash, key)
@@ -348,57 +429,60 @@ class PragueHotelCoffeeAnalyzer
     end
   end
 
-  def debug_serpapi_response(results, page)
-    return unless SERPAPI_DEBUG
+  def debug_serpapi_response(results, page, serpapi_debug:, serpapi_debug_stdout:)
+    return unless serpapi_debug
 
     debug_path = "serpapi_response_page_#{page + 1}.json"
     debug_json = JSON.pretty_generate(results)
 
     File.write(debug_path, debug_json)
     puts "Full SerpApi response saved to #{debug_path}"
-    puts debug_json if SERPAPI_DEBUG_STDOUT
+    puts debug_json if serpapi_debug_stdout
   end
 
-  def matching_star_hotel?(hotel)
-    value(hotel, :extracted_hotel_class).to_i == HOTEL_CLASS.to_i ||
-      value(hotel, :hotel_class).to_i == HOTEL_CLASS.to_i ||
-      value(hotel, :hotel_class).to_s.match?(/\b#{Regexp.escape(HOTEL_CLASS)}[ -]?star\b/i)
+  def matching_star_hotel?(hotel, hotel_class:)
+    value(hotel, :extracted_hotel_class).to_i == hotel_class.to_i ||
+      value(hotel, :hotel_class).to_i == hotel_class.to_i ||
+      value(hotel, :hotel_class).to_s.match?(/\b#{Regexp.escape(hotel_class.to_s)}[ -]?star\b/i)
   end
 
-  def analyze_hotel(hotel)
+  def analyze_hotel(hotel, photo_limit:, fetch_hotel_photos:)
     puts
     puts "-" * 80
     puts value(hotel, :name)
     puts "-" * 80
 
-    photos = fetch_hotel_photos(hotel)
+    photos = fetch_hotel_photos(hotel, photo_limit: photo_limit, fetch_hotel_photos: fetch_hotel_photos)
 
     puts "Photos selected for analysis: #{photos.size}"
 
-    detections =
-      photos.filter_map do |photo_url|
-        puts "Analyzing #{photo_url}"
+    detections = []
+    photos_scanned = 0
 
-        detection = CoffeeMachineDetector.detect(photo_url)
-        detection&.merge("image_url" => photo_url)
-      end
+    photos.each do |photo_url|
+      puts "Analyzing #{photo_url}"
+      photos_scanned += 1
 
-    positives =
-      detections.select do |d|
-        d["coffee_machine"] == true &&
-          d["suitable_room_photo"] == true &&
-          suitable_scene_type?(d["scene_type"]) &&
-          d["room_evidence"].to_s.strip != "" &&
-          d["coffee_machine_evidence"].to_s.strip != "" &&
-          d["confidence"].to_f >= 0.80
+      detection = CoffeeMachineDetector.detect(photo_url)
+      next if detection.nil?
+
+      detection = detection.merge("image_url" => photo_url)
+      detections << detection
+
+      if positive_detection?(detection)
+        puts "Coffee machine found with sufficient confidence; stopping photo analysis for this hotel."
+        break
       end
+    end
+
+    positives = detections.select { |d| positive_detection?(d) }
 
     {
       hotel: value(hotel, :name),
       coffee_machine_present: positives.any?,
       highest_confidence: positives.map { |d| d["confidence"] }.max,
       positive_photos: positives.count,
-      photos_scanned: photos.count,
+      photos_scanned: photos_scanned,
       detections: detections,
       evidence: positives.first(3)
     }
@@ -409,19 +493,28 @@ class PragueHotelCoffeeAnalyzer
     }
   end
 
+  def positive_detection?(detection)
+    detection["coffee_machine"] == true &&
+      detection["suitable_room_photo"] == true &&
+      suitable_scene_type?(detection["scene_type"]) &&
+      detection["room_evidence"].to_s.strip != "" &&
+      detection["coffee_machine_evidence"].to_s.strip != "" &&
+      detection["confidence"].to_f >= 0.80
+  end
+
   def suitable_scene_type?(scene_type)
     %w[guest_room kitchenette suite].include?(scene_type.to_s)
   end
 
-  def fetch_hotel_photos(hotel)
+  def fetch_hotel_photos(hotel, photo_limit:, fetch_hotel_photos:)
     photos = []
 
-    if FETCH_HOTEL_PHOTOS
+    if fetch_hotel_photos
       photos.concat(fetch_room_section_photos(value(hotel, :property_token)))
     end
 
     photos.concat(image_urls_from(value(hotel, :images)))
-    photos.uniq.first(HOTEL_PHOTO_LIMIT)
+    photos.uniq.first(photo_limit)
   end
 
   def fetch_room_section_photos(property_token)
@@ -458,4 +551,18 @@ class PragueHotelCoffeeAnalyzer
   end
 end
 
-PragueHotelCoffeeAnalyzer.new.run
+HotelCoffeeAnalyzer.analyze(
+  api_key: SERPAPI_API_KEY,
+  destination: HOTEL_DESTINATION,
+  country: HOTEL_COUNTRY,
+  check_in_date: CHECK_IN_DATE,
+  check_out_date: CHECK_OUT_DATE,
+  adults: HOTEL_ADULTS,
+  hotel_class: HOTEL_CLASS,
+  result_limit: HOTEL_RESULT_LIMIT,
+  search_pages: HOTEL_SEARCH_PAGES,
+  photo_limit: HOTEL_PHOTO_LIMIT,
+  fetch_hotel_photos: FETCH_HOTEL_PHOTOS,
+  serpapi_debug: SERPAPI_DEBUG,
+  serpapi_debug_stdout: SERPAPI_DEBUG_STDOUT
+)

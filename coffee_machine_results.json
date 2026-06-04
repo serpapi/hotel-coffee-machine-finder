@@ -1,6 +1,86 @@
 [
   {
-    "hotel": "Hotel Atlantic Prague Old Town",
+    "hotel": "Stages Hotel Prague, a Tribute Portfolio Hotel",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "exterior",
+        "suitable_room_photo": false,
+        "room_evidence": "No private guest room or suite interior visible; image shows hotel exterior courtyard view",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "No coffee machine visible in the exterior hotel courtyard area",
+        "confidence": 1.0,
+        "reason": "The image is an exterior view of the hotel with no visible coffee machine or private room evidence",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF_0uxLjsCeh2QeMPA4KgGbRAToRbDsUVY8bGTQ6pOAlBT76yMFMutYpVpsxca41VnOEnX3cNhCfFw0_81rDN9uXLNAw3UnkQCVGJ2SshJ07zMQpfURDw_TXK55T-bf7t3-cri4Rw=s10000"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "Wellness Hotel Step",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "other",
+        "suitable_room_photo": false,
+        "room_evidence": "No evidence of a private guest room, suite, or kitchenette is visible",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "No coffee machine is visible in the image",
+        "confidence": 1.0,
+        "reason": "The image shows an indoor pool area, not a guest room or kitchenette, and no coffee machine is visible",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEULUBeecCmWXjjJ__R6yV3TyUiWiqdUWC31Mz_OfNFBEFNU_vNQoC0hMrr8lgPswn0hBMQGCLB1RZrxTAK1Bp-nCaFH5yvBE-gNKmDbD_TCmzzcMeZXSrepTmmndoQ3FKogx5UIppssQbR=s10000"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "Hotel Ametyst Prague",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "guest_room",
+        "suitable_room_photo": true,
+        "room_evidence": "Bed with pillows, bedside tables, chairs, and decor are visible",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "No coffee machine is visible in the image",
+        "confidence": 0.99,
+        "reason": "The image shows a private guest room with bed and furniture, but no coffee machine is clearly visible",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEESvNPm-_Yxyb1PNPKHVlmzLxguag82YCPqgYIrr-EyOQDewgduhthQBlhNuuL5LNOUjq_WQGKguqbFCqJJ1E7KqtR7k55tnP86tkD0_fauo4VhRgg5o8ZD5fUH3-PE1xdlIPQFw=s10000"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "H7 Palace",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "exterior",
+        "suitable_room_photo": false,
+        "room_evidence": "No interior or private room visible, only building facade",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "No coffee machine visible in the exterior building facade",
+        "confidence": 1.0,
+        "reason": "The image is an exterior photo of a building facade and does not show any coffee machine or interior room.",
+        "image_url": "https://photos.hotelbeds.com/giata/original/63/635009/635009a_hb_a_003.jpg"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "Hotel Leon D'Oro",
     "coffee_machine_present": false,
     "highest_confidence": null,
     "positive_photos": 0,
@@ -9,14 +89,125 @@
       {
         "scene_type": "reception",
         "suitable_room_photo": false,
-        "room_evidence": "Reception desk, staff, entrance visible",
+        "room_evidence": "No private room evidence like bed or kitchenette visible; image shows reception desk and lobby area",
         "coffee_machine": false,
-        "coffee_machine_evidence": "No coffee machine visible in the image",
-        "confidence": 1.0,
-        "reason": "Image shows a hotel reception area with no visible coffee machine",
-        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHFJ-GoJ02jT6gKK97Le3eIunF_ENY1eDITVEcp8YVEu3KsDsm1kF_ZP9OfqTjx7yT-JRZ8fE9L1_K6zVHpj0rRj-UPIG5mZDnXMNhacAvi1faMOLS_yzvMxDkuBMzV9wv-Exv8=s10000"
+        "coffee_machine_evidence": "No coffee machine visible in the reception area",
+        "confidence": 0.99,
+        "reason": "Image is of a hotel reception area with no coffee machine visible",
+        "image_url": "https://images.trvl-media.com/lodging/2000000/1860000/1850700/1850662/86ddc691_z.jpg"
       }
     ],
     "evidence": []
+  },
+  {
+    "hotel": "Hotel Caesar Prague",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "guest_room",
+        "suitable_room_photo": true,
+        "room_evidence": "Bed with pillows and bedside table visible",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "No coffee machine visible in the image",
+        "confidence": 0.99,
+        "reason": "The image shows a private guest room with a bed and bedside table but no coffee machine is visible.",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAECAUaSG7UaFw1cY0Ps4PYZcOauRqbbVDBXj9G1u6XWPSMTnXxIB9hqFsoy4xYOGNC-d4wvRNND3b4U0_Esrqfyp-Rh-YFLToWR3Ii8nSNlQqkFWEV35YKxTYkvC5Z5jiVvXwOCRK7s_Niw=s10000"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "Occidental Praha Five",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "guest_room",
+        "suitable_room_photo": true,
+        "room_evidence": "Bed, bedside tables, curtains, and TV in a private room",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "",
+        "confidence": 1.0,
+        "reason": "No coffee machine is visible in the image of a private guest room",
+        "image_url": "https://images.trvl-media.com/lodging/4000000/3610000/3605700/3605698/6458f6fc_z.jpg"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "LIFESTYLE HOTEL",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "guest_room",
+        "suitable_room_photo": true,
+        "room_evidence": "Bed, bedside tables with lamps, and curtains are visible",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "No coffee machine is visible in the image",
+        "confidence": 0.99,
+        "reason": "The image shows a private guest room with a bed and bedside tables, but no coffee machine is visible",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE6Mrs94Bv7IPfrZ3JsO22EiR3hcGERS-q2ZoWcZAU7GmsNi85r7URSRXLrR5AiwPIjn0hEcHpG7EGsYBaGLtms0y29ebDkbz4qyeB-BF1dOAj9ck-sSEcqFmxf7-nGCB2EyNUChA=s10000"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "Hotel Praga 1",
+    "coffee_machine_present": false,
+    "highest_confidence": null,
+    "positive_photos": 0,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "restaurant",
+        "suitable_room_photo": false,
+        "room_evidence": "No private room elements like bed or kitchenette visible",
+        "coffee_machine": false,
+        "coffee_machine_evidence": "No coffee machine is visible in the image, only cups of coffee and other breakfast items",
+        "confidence": 1,
+        "reason": "Image shows a breakfast table with food and drinks but no coffee machine is visible; setting is a restaurant or breakfast room, not a guest room",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFIsweeBnY-BfjyDnLLCnjjecnZw33k40xzQ9--UurxZMSiYNTCAN3_FzCJPSGkCmja9ANOSbPjipi2OgCiih_lv7Y1S-VO4CU098hhiToUQ8r6rQNs87WxJKelO9_r6BPw-IEKe9RGXKgC=s10000"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "hotel": "Occidental Praha",
+    "coffee_machine_present": true,
+    "highest_confidence": 0.95,
+    "positive_photos": 1,
+    "photos_scanned": 1,
+    "detections": [
+      {
+        "scene_type": "guest_room",
+        "suitable_room_photo": true,
+        "room_evidence": "Bed with pillows and bedside table visible",
+        "coffee_machine": true,
+        "coffee_machine_evidence": "Purple pod coffee maker visible on the desk",
+        "confidence": 0.95,
+        "reason": "A purple pod coffee maker is clearly visible on the desk in a private guest room with a bed",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEjlZ7oYYUjR1y-VAYYPz0VuftzxVS4aeqFN1hKphaUgs8Up5nT83-km8ksQgR27Q0-ywkr9IKQYgzmVozuSDe76keTb8dw91SzrrmtgsdmiqlDTUo9Re-TI7s6kp9XeWFLufZZ=s10000"
+      }
+    ],
+    "evidence": [
+      {
+        "scene_type": "guest_room",
+        "suitable_room_photo": true,
+        "room_evidence": "Bed with pillows and bedside table visible",
+        "coffee_machine": true,
+        "coffee_machine_evidence": "Purple pod coffee maker visible on the desk",
+        "confidence": 0.95,
+        "reason": "A purple pod coffee maker is clearly visible on the desk in a private guest room with a bed",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEjlZ7oYYUjR1y-VAYYPz0VuftzxVS4aeqFN1hKphaUgs8Up5nT83-km8ksQgR27Q0-ywkr9IKQYgzmVozuSDe76keTb8dw91SzrrmtgsdmiqlDTUo9Re-TI7s6kp9XeWFLufZZ=s10000"
+      }
+    ]
   }
 ]
