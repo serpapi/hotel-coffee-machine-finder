@@ -1,6 +1,6 @@
 # Hotel Coffee Machine Finder
 
-A Ruby script that searches Google Hotels through SerpApi, fetches hotel room photos, and uses a vision-capable LLM through RubyLLM/OpenAI to detect whether a private hotel room appears to include a real coffee machine.
+A Ruby script that searches Google Hotels through SerpApi, fetches hotel room photos, and uses a vision-capable LLM through RubyLLM/OpenAI to detect whether a private hotel room appears to include a real coffee machine. You can also read the associated post [Categorizing hotels using Google Hotels images](https://serpapi.com/blog/categorizing-hotels-google-hotels-images)
 
 ## What it does
 
